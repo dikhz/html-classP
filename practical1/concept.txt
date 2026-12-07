@@ -1,0 +1,50 @@
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+Program: 
+
+
+Client-Server Architecture
+
+What is a Client?
+A client is a computer, laptop, workstation, or mobile device used by a person to access applications and services. A web browser, such as Google Chrome or Microsoft Edge, is also a client. The client sends requests to a server and receives information in return.
+
+
+What is a Server?
+A server is a computer or software program that provides services, resources, or data to clients over a network. It can store websites, files, databases, applications, and user information. When a client requests a webpage, the server processes the request and sends the webpage back to the client.
+
+
+How Client and Server Work
+
+The client sends a request to the server. The server receives the request, processes it, and sends a response back to the client. For example, when a student opens a college portal in a browser, the browser requests the webpage from the college server. The server sends the required HTML page, I mages, and other resources to the browser.
+
+Example: Opening Google : When a user opens Google, different network layers work together. The application layer uses HTTP or HTTPS to request the webpage. The transport layer uses TCP to deliver the data reliably. The internet layer uses IP to send the data to the correct computer. The network layer uses Wi-Fi or Ethernet to move the data through the network.
+
+
+TYPES OF CLIENT SERVER ARCHITECTURE :
+ 2-Tier and 3-Tier Architecture
+
+2-Tier Architecture
+In a 2-tier architecture, the application is divided into two systems: the client and the server. The client communicates directly with the server or database server. The business logic is often handled by the client application.
+This architecture is suitable for small applications, such as desktop applications and MS Access databases. It is simple to build, but security and scalability are limited.
+3-Tier Architecture
+In a 3-tier architecture, the application is divided into three separate layers. Each layer works independently and has a different responsibility.
+•	Presentation Layer: This is the user interface seen by the client, such as a website or mobile application.
+•	Application Layer: This layer contains business logic and processes requests from the client.
+•	Database Layer: This layer stores and manages data, such as student information, marks, and course details.
+
+
+                                                                                                                
+Difference Between 2-Tier and 3-Tier Architecture 
+
+2-tier architecture has two layers, while 3-tier architecture has three layers. In 2-tier architecture, business logic is usually handled by the client. In 3-tier architecture, business logic is handled by a separate application server.
+2-tier architecture has lower security and limited scalability. It is suitable for small applications. 3-tier architecture provides better security, easier maintenance, and high scalability. It is suitable for large applications such as Amazon, Flipkart, and online college portals.
+
+
+What is an HTTP Request?
+An HTTP request is a message sent by a browser to a web server. The browser uses it to request a webpage, image, video, file, or other data. For example, when a student clicks the Courses link on a college portal, the browser sends a request to the server for the courses page.
+
+
+The GET method is used to request information from a server. The POST method is used to send information to a server, such as registration form data.
+What is an HTTP Response?
+An HTTP response is the message sent by the server back to the browser. It contains a status code, response headers, and the requested content. A successful response usually has the status code 200 OK.
+
+                                      

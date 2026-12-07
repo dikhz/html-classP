@@ -1,0 +1,63 @@
+# CREATIVE HUB – CSS EFFECTS DEMONSTRATION WEBPAGE
+
+## 1. Project Overview
+The Creative Hub webpage is a creative gallery website designed to demonstrate the use of CSS transforms, transitions, and animations. It displays different images in attractive cards and includes interactive visual effects.
+
+The webpage uses a dark blue theme with cyan highlights, creating a modern and visually appealing design.
+
+## 2. What the Webpage Shows
+
+### A. Header
+- Displays the website name **CREATIVE HUB**.
+- Contains three navigation links:
+  - Home
+  - Gallery
+  - Features
+- Uses Flexbox to align the website title and navigation menu.
+- Navigation links change color when hovered over.
+
+### B. Home / Hero Section
+- Displays the heading **Explore Creative Designs**.
+- Includes a short description about CSS transforms, transitions, and animations.
+- Contains an **Explore Now** button.
+- Clicking the button smoothly scrolls the webpage to the Gallery section.
+- Uses a gradient background and entrance animations.
+
+### C. Creative Gallery Section
+Displays three creative image cards:
+
+1. **Nature:** Shows a mountain landscape and demonstrates image zoom effects.
+2. **Night Sky:** Displays a night sky image with a short description.
+3. **Architecture:** Shows modern architecture and demonstrates interactive card animations.
+
+Each card includes:
+- An image
+- A heading
+- A short description
+
+When the user hovers over a card, it moves upward, rotates slightly, and displays a shadow. The image inside the card also zooms in smoothly.
+
+### D. CSS Effects Demonstration Section
+Displays four CSS effects in separate boxes:
+
+- **Scale Effect:** Demonstrates changing the size of an element.
+- **Rotate Effect:** Demonstrates rotating an element.
+- **Translate Effect:** Demonstrates moving an element.
+- **Hover Transition:** Demonstrates smooth changes when hovering over an element.
+
+This section also contains a moving circle that continuously bounces using CSS keyframe animation.
+
+### E. Footer
+Displays the copyright information:
+
+© 2026 Creative Hub | Designed using HTML and CSS
+
+## 3. Technologies and HTML/CSS Elements Used
+
+### HTML Elements
+- `<html>` – Defines the HTML document.
+- `<head>` – Contains the page title and CSS styling.
+- `<title>` – Sets the webpage title.
+- `<style>` – Contains internal CSS.
+- `<body>` – Contains the visible webpage content.
+- `<header>` – Defines

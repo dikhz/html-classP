@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+</head>
+
+<body class="bg-light">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
+        <a class="navbar-brand fw-bold text-info" href="#">StudentHub</a>
+
+        <div class="ms-auto">
+            <a href="#home" class="text-white text-decoration-none me-3">Home</a>
+            <a href="#courses" class="text-white text-decoration-none me-3">Courses</a>
+            <a href="#contact" class="text-white text-decoration-none">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Welcome Section -->
+    <section id="home" class="container-fluid bg-primary text-white p-5 text-center">
+        <h1 class="fw-bold">Welcome to StudentHub!</h1>
+        <p class="lead">Your learning journey starts here.</p>
+        <button class="btn btn-warning mt-2">Explore Courses</button>
+    </section>
+
+    <!-- Dashboard Cards -->
+    <div class="container my-5">
+
+        <h2 class="text-center text-dark mb-4">My Dashboard</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card text-center shadow h-100">
+                    <div class="card-body">
+                        <h1 class="text-primary">📚</h1>
+                        <h4 class="card-title">My Courses</h4>
+                        <p class="card-text">Explore your enrolled subjects.</p>
+                        <button class="btn btn-primary">View Courses</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card text-center shadow h-100">
+                    <div class="card-body">
+                        <h1 class="text-success">📝</h1>
+                        <h4 class="card-title">Assignments</h4>
+                        <p class="card-text">Check your pending assignments.</p>
+                        <button class="btn btn-success">View Tasks</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card text-center shadow h-100">
+                    <div class="card-body">
+                        <h1 class="text-danger">📊</h1>
+                        <h4 class="card-title">Results</h4>
+                        <p class="card-text">Check your academic performance.</p>
+                        <button class="btn btn-danger">View Results</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Courses Section -->
+    <section id="courses" class="container my-5">
+
+        <h2 class="text-center mb-4">Popular Courses</h2>
+
+        <div class="row g-4">
+
+            <div class="col-sm-6 col-lg-3">
+                <div class="card shadow h-100">
+                    <div class="card-body">
+                        <h5 class="text-primary">Web Development</h5>
+                        <p>Learn HTML, CSS and Bootstrap.</p>
+                        <span class="badge bg-primary">Beginner</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+                <div class="card shadow h-100">
+                    <div class="card-body">
+                        <h5 class="text-success">Programming</h5>
+                        <p>Learn programming and logic building.</p>
+                        <span class="badge bg-success">Intermediate</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+                <div class="card shadow h-100">
+                    <div class="card-body">
+                        <h5 class="text-danger">Mathematics</h5>
+                        <p>Improve your mathematical concepts.</p>
+                        <span class="badge bg-danger">Academic</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+                <div class="card shadow h-100">
+                    <div class="card-body">
+                        <h5 class="text-warning">Artificial Intelligence</h5>
+                        <p>Explore modern AI technologies.</p>
+                        <span class="badge bg-warning text-dark">Advanced</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="container my-5">
+        <div class="bg-white shadow rounded p-4 text-center">
+            <h2 class="text-primary">Need Help?</h2>
+            <p class="text-muted">Contact our student support team.</p>
+            <button class="btn btn-dark">Contact Us</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center p-4 mt-5">
+        <h4 class="text-info">StudentHub</h4>
+        <p class="mb-0">© 2026 StudentHub. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

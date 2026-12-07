@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nova Studio | Creative Design</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="p11.css">
+
+    <!-- Internal CSS -->
+    <style>
+
+        * {
+            scroll-behavior: smooth;
+        }
+
+        /* Element Selector */
+        h2 {
+            color: #49318e;
+            font-size: 30px;
+        }
+
+        /* Class Selector */
+        .tagline {
+            color: #7655e8;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        /* ID Selector */
+        #special {
+            color: #e05a87;
+            font-weight: bold;
+        }
+
+        /* Group Selector */
+        h1, h3 {
+            font-family: Georgia, serif;
+        }
+
+        /* Descendant Selector */
+        .hero p {
+            line-height: 1.8;
+        }
+
+        /* Attribute Selector */
+        a[href^="#"] {
+            text-decoration: none;
+        }
+
+        /* Hover Selector */
+        nav a:hover {
+            color: #c4a7ff;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav style="
+        background:#17152e;
+        padding:20px 8%;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        flex-wrap:wrap;">
+
+        <h3 style="color:#c4a7fd;font-size:25px;">
+            ✦ NOVA
+        </h3>
+
+        <div style="display:flex;gap:25px;flex-wrap:wrap;">
+
+            <a href="#home" style="color:white;">Home</a>
+            <a href="#about" style="color:white;">About</a>
+            <a href="#services" style="color:white;">Services</a>
+            <a href="#contact" style="color:white;">Contact</a>
+
+        </div>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <header class="hero" id="home"
+    style="padding:100px 20px;text-align:center;">
+
+        <p class="tagline" style="color:#d7c5ff;">
+            DESIGN • CREATIVITY • INNOVATION
+        </p>
+
+        <h1 style="
+            color:white;
+            font-size:52px;
+            margin:20px 0;">
+            Ideas Into <span style="color:#c4a7fd;">Reality.</span>
+        </h1>
+
+        <p style="max-width:650px;margin:20px auto;color:#eee;">
+            We create beautiful digital experiences that combine
+            creativity, technology and innovation.
+        </p>
+
+        <a href="#services"
+        style="
+            display:inline-block;
+            background:#ffbf79;
+            color:#302044;
+            padding:13px 30px;
+            border-radius:30px;
+            font-weight:bold;
+            margin-top:15px;">
+            Explore Our Work →
+        </a>
+
+    </header>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="intro" id="about"
+    style="padding:65px 9%;text-align:center;">
+
+        <p class="tagline">WHO WE ARE</p>
+
+        <h2 style="margin:15px 0;">
+            Creativity Meets Technology
+        </h2>
+
+        <p class="description">
+            Nova Studio is a creative digital space where ideas
+            transform into meaningful designs. We believe that
+            every great creation starts with imagination.
+        </p>
+
+        <p class="highlight">
+            Our mission is to make the digital world more creative,
+            attractive and user-friendly.
+        </p>
+
+        <p id="special">
+            Think Different. Create Better.
+        </p>
+
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+
+        <p class="tagline" style="text-align:center;">
+            WHAT WE DO
+        </p>
+
+        <h2 style="text-align:center;margin:12px 0 30px;">
+            Our Creative Services
+        </h2>
+
+        <div class="card-container">
+
+            <div class="card">
+                <h3>✦ Web Design</h3>
+                <p>
+                    Designing modern, responsive and beautiful
+                    websites with amazing user experiences.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>◈ Graphic Design</h3>
+                <p>
+                    Creating unique graphics, illustrations
+                    and visual identities.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>✧ Digital Innovation</h3>
+                <p>
+                    Exploring new technologies and transforming
+                    creative ideas into digital solutions.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- COLOR SECTION -->
+    <section class="colors"
+    style="padding:60px 9%;">
+
+        <p class="tagline" style="text-align:center;">
+            OUR COLOR PALETTE
+        </p>
+
+        <h2 style="text-align:center;margin:12px 0 25px;">
+            Colors That Inspire
+        </h2>
+
+        <div class="color-container">
+
+            <div class="color purple">Purple</div>
+            <div class="color pink">Pink</div>
+            <div class="color blue">Blue</div>
+            <div class="color orange">Orange</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TYPOGRAPHY SECTION -->
+    <section class="typography">
+
+        <p class="tagline">DESIGN DETAILS</p>
+
+        <h2>Typography & Text Styling</h2>
+
+        <p class="bold">Bold Typography Example</p>
+
+        <p class="italic">Elegant Italic Typography</p>
+
+        <p class="underline">Underlined Text Example</p>
+
+        <p class="uppercase">creative design studio</p>
+
+        <p class="shadow">Make Your Ideas Stand Out!</p>
+
+        <p style="font-size:20px;">
+            This text uses 20px units.
+        </p>
+
+        <p style="font-size:1.5em;">
+            This text uses 1.5em units.
+        </p>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="about" id="contact">
+
+        <p class="tagline">LET'S CREATE TOGETHER</p>
+
+        <h2>Have a Creative Idea?</h2>
+
+        <p>
+            Great things happen when creativity meets technology.
+            Start exploring and bring your imagination to life.
+        </p>
+
+        <h3 style="color:#7952c7;margin-top:20px;">
+            Imagine. Design. Inspire.
+        </h3>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <h3 style="color:#c4a7fd;">✦ NOVA STUDIO</h3>
+
+        <p>Where Creativity Meets Innovation</p>
+
+        <p>© 2026 Nova Studio. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>

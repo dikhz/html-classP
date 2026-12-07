@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile | My Portfolio</title>
+
+    <!-- INTERNAL CSS -->
+    <style>
+
+        /* Element Selector */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f1ff;
+            color: #39334f;
+        }
+
+        h2 {
+            color: #633bb0;
+        }
+
+        p {
+            color: #68617e;
+        }
+
+        /* Class Selector */
+        .highlight {
+            color: #7952c7;
+            font-weight: bold;
+        }
+
+        .section-title {
+            color: #59369c;
+            border-bottom: 2px solid #d7c5ff;
+            padding-bottom: 8px;
+        }
+
+        /* ID Selector */
+        #student-name {
+            color: #4d288e;
+            font-size: 32px;
+        }
+
+        /* Attribute Selector */
+        input[type="email"] {
+            border: 2px solid #a78bfa;
+        }
+
+        /* Combined Selector */
+        .profile h2 {
+            color: #7044c8;
+        }
+
+        /* Descendant Selector */
+        .profile p {
+            line-height: 1.8;
+        }
+
+        /* Inheritance */
+        .profile {
+            font-family: Arial, sans-serif;
+            color: #514b67;
+        }
+
+        /* Pseudo-class */
+        button:hover {
+            background-color: #49318e;
+            color: white;
+        }
+
+        /* Skills */
+        .skill {
+            display: inline-block;
+            background: #eee5ff;
+            color: #7044c8;
+            padding: 9px 16px;
+            margin: 6px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        /* Form */
+        input {
+            display: block;
+            width: 85%;
+            padding: 12px;
+            margin: 15px auto;
+            border: 1px solid #d5c5f5;
+            border-radius: 7px;
+            box-sizing: border-box;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            .profile {
+                width: 85% !important;
+                padding: 20px !important;
+            }
+
+            input {
+                width: 100%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header style="
+        background:linear-gradient(120deg,#30204f,#7044c8,#a78bfa);
+        color:white;
+        text-align:center;
+        padding:45px 20px;">
+
+        <h1 style="color:white;font-size:36px;">
+            MY STUDENT PROFILE
+        </h1>
+
+        <p style="color:#eee4ff;font-size:17px;">
+            Welcome to my personal portfolio
+        </p>
+
+        <p style="color:#e5d4ff;letter-spacing:2px;">
+            LEARN • GROW • ACHIEVE
+        </p>
+
+    </header>
+
+
+    <!-- PROFILE CARD -->
+    <div class="profile" style="
+        background:white;
+        width:65%;
+        margin:40px auto;
+        padding:35px;
+        border-radius:18px;
+        text-align:center;
+        box-shadow:0 8px 25px rgba(70,40,120,0.12);">
+
+        <!-- PROFILE AVATAR -->
+        <div style="
+            background:linear-gradient(135deg,#7952c7,#b18af5);
+            color:white;
+            width:95px;
+            height:95px;
+            border-radius:50%;
+            margin:auto;
+            font-size:40px;
+            line-height:95px;
+            font-weight:bold;">
+            S
+        </div>
+
+        <h2 id="student-name">Student Name</h2>
+
+        <p class="highlight" style="font-size:18px;">
+            B.Tech Computer Science Student
+        </p>
+
+        <p style="color:#8b7ba9;">
+            Passionate Learner | Future Developer | Creative Thinker
+        </p>
+
+
+        <!-- ABOUT ME -->
+        <hr style="border:1px solid #eee5ff;margin:30px 0;">
+
+        <h2 class="section-title">About Me</h2>
+
+        <p>
+            Hello! I am a computer science student who loves
+            exploring technology and learning new things.
+            I enjoy solving problems, creating websites
+            and developing innovative ideas.
+        </p>
+
+        <p style="color:#7952c7;font-weight:bold;">
+            My goal is to become a skilled software developer
+            and contribute to the world of technology.
+        </p>
+
+
+        <!-- EDUCATION -->
+        <hr style="border:1px solid #eee5ff;margin:30px 0;">
+
+        <h2 class="section-title">Educational Background</h2>
+
+        <div style="
+            background:#f8f5ff;
+            padding:18px;
+            border-radius:12px;
+            margin:15px 0;">
+
+            <h3 style="color:#7044c8;">
+                Bachelor of Technology
+            </h3>
+
+            <p style="color:#66568c;">
+                Computer Science and Engineering
+            </p>
+
+            <p style="color:#9a83c7;">
+                Currently Pursuing Undergraduate Studies
+            </p>
+
+        </div>
+
+        <div style="
+            background:#f8f5ff;
+            padding:18px;
+            border-radius:12px;">
+
+            <h3 style="color:#7044c8;">
+                Senior Secondary Education
+            </h3>
+
+            <p>Science Stream (PCM)</p>
+
+            <p style="color:#9a83c7;">
+                Physics • Chemistry • Mathematics
+            </p>
+
+        </div>
+
+
+        <!-- SKILLS -->
+        <hr style="border:1px solid #eee5ff;margin:30px 0;">
+
+        <h2 class="section-title">My Technical Skills</h2>
+
+        <p>Here are some technologies I am learning:</p>
+
+        <div style="margin:20px 0;">
+
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">C Programming</span>
+            <span class="skill">Python</span>
+            <span class="skill">Problem Solving</span>
+            <span class="skill">Web Development</span>
+
+        </div>
+
+
+        <!-- HOBBIES -->
+        <hr style="border:1px solid #eee5ff;margin:30px 0;">
+
+        <h2 class="section-title">My Interests & Hobbies</h2>
+
+        <div style="
+            background:#f8f5ff;
+            padding:20px;
+            border-radius:12px;">
+
+            <p style="color:#7952c7;">✦ Learning New Technologies</p>
+
+            <p style="color:#db6c99;">✦ Drawing & Creative Designing</p>
+
+            <p style="color:#5486c9;">✦ Travelling & Exploring Places</p>
+
+            <p style="color:#399d83;">✦ Music & Dance</p>
+
+        </div>
+
+
+        <!-- ACHIEVEMENTS -->
+        <hr style="border:1px solid #eee5ff;margin:30px 0;">
+
+        <h2 class="section-title">My Goals</h2>
+
+        <p>
+            My aim is to improve my programming skills,
+            work on real-world projects and gain practical
+            knowledge of software development.
+        </p>
+
+        <p style="color:#7044c8;font-weight:bold;">
+            Dream Big. Work Hard. Stay Curious.
+        </p>
+
+
+        <!-- CONTACT -->
+        <hr style="border:1px solid #eee5ff;margin:30px 0;">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <p>
+            Have a project idea or want to connect?
+            Feel free to send me a message.
+        </p>
+
+        <form>
+
+            <input type="text" placeholder="Enter Your Name">
+
+            <input type="email" placeholder="Enter Your Email">
+
+            <input type="text" placeholder="Enter Your Message">
+
+            <button type="submit" style="
+                background:#7952c7;
+                color:white;
+                padding:13px 35px;
+                border:none;
+                border-radius:8px;
+                cursor:pointer;
+                font-size:15px;">
+                Send Message
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer style="
+        background:#292044;
+        color:white;
+        text-align:center;
+        padding:28px;">
+
+        <h3 style="color:#c4a7fd;">
+            THANK YOU FOR VISITING!
+        </h3>
+
+        <p style="color:#ddd1f5;">
+            Learning Today, Leading Tomorrow.
+        </p>
+
+        <p style="color:#a99ac8;font-size:13px;">
+            © 2026 Student Profile | All Rights Reserved
+        </p>
+
+    </footer>
+
+</body>
+</html>

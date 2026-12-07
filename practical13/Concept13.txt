@@ -1,0 +1,84 @@
+# PRODUCT AND SERVICE STORE WEBPAGE
+
+## 1. Project Overview
+
+The Product and Service Store webpage is a simple online store interface created using HTML and Internal CSS. It displays different products and services in an organized card layout.
+
+The webpage also demonstrates important CSS concepts, especially the CSS Box Model and the `box-sizing` property. It uses different colors, borders, spacing, and hover effects to create an attractive store layout.
+
+## 2. What the Webpage Shows
+
+The webpage contains the following sections:
+
+**1. Header**
+
+Displays the title "PRODUCT & SERVICE STORE" with the tagline "Quality Products and Reliable Services at One Place."
+
+**2. Navigation Bar**
+
+Contains links to different sections of the webpage:
+- Products
+- Services
+- Box Model
+- Offers
+
+These links help users move directly to the selected section.
+
+**3. Welcome Section**
+
+Introduces the online store and explains that the webpage demonstrates CSS Box Model concepts such as margin, padding, borders, width, height, and box sizing.
+
+**4. Popular Products**
+
+Displays six products using individual product cards. Each card contains an emoji representing the product, its name, a short description, its price, and a View Product link.
+
+The products displayed are:
+- Laptop – ₹45,000
+- Headphones – ₹1,500
+- Smart Watch – ₹2,500
+- Smartphone – ₹18,000
+- Keyboard – ₹900
+- Wireless Mouse – ₹600
+
+**5. Our Services**
+
+Displays three service cards:
+- Web Development
+- Graphic Designing
+- Technical Support
+
+Each card includes a short description of the service.
+
+**6. CSS Box Model Demonstration**
+
+Explains the four parts of the CSS Box Model:
+- Content
+- Padding
+- Border
+- Margin
+
+A demonstration box is created using a width of 300px, height of 120px, padding of 20px, and border of 5px.
+
+**7. Box-Sizing Property**
+
+Demonstrates two types of box sizing:
+
+- **Content-Box:** The padding and border are added outside the specified width.
+- **Border-Box:** The padding and border are included within the specified width.
+
+Both examples use a specified width of 250px to demonstrate the difference.
+
+**8. Special Offers**
+
+Displays a special discount message encouraging visitors to explore the latest offers.
+
+**9. Footer**
+
+Displays the store name, a customer satisfaction tagline, contact email, and copyright information.
+
+## 3. Technologies and HTML/CSS Elements Used
+
+### HTML Elements
+
+- `<html>` – Defines the HTML document.
+- `<

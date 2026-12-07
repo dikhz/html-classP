@@ -1,0 +1,796 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVA - Online Shopping Store</title>
+
+    <!-- INTERNAL CSS -->
+    <style>
+
+        /* UNIVERSAL SELECTOR */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* BODY */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f5fc;
+            color: #30284a;
+        }
+
+        /* NAVIGATION BAR */
+        nav {
+            background-color: #21183d;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: #c5a5ff;
+            font-size: 27px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #c5a5ff;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            background: linear-gradient(120deg, #30204f, #7044c8, #a78bfa);
+            color: white;
+            text-align: center;
+            padding: 85px 20px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            color: #eee5ff;
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .hero button {
+            background-color: #ffca8a;
+            color: #30204f;
+            margin-top: 25px;
+        }
+
+        /* GENERAL BUTTON */
+        button {
+            padding: 12px 28px;
+            border: none;
+            border-radius: 7px;
+            background-color: #7044c8;
+            color: white;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #49318e;
+            color: white;
+        }
+
+        /* CATEGORY SECTION */
+        .categories {
+            padding: 45px 8%;
+            text-align: center;
+        }
+
+        .categories h2 {
+            color: #49318e;
+            font-size: 29px;
+            margin-bottom: 25px;
+        }
+
+        .category-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .category {
+            background-color: white;
+            width: 150px;
+            padding: 22px 12px;
+            border: 1px solid #e5dcf5;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(60, 35, 100, 0.07);
+        }
+
+        .category h3 {
+            color: #7044c8;
+            margin-top: 12px;
+            font-size: 16px;
+        }
+
+        .category-icon {
+            font-size: 35px;
+        }
+
+        /* PRODUCTS SECTION */
+        .products {
+            padding: 55px 7%;
+            text-align: center;
+            background-color: #eee9f8;
+        }
+
+        .products h2 {
+            color: #49318e;
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            color: #77708b;
+            margin-bottom: 35px;
+            font-size: 16px;
+        }
+
+        /* PRODUCT CONTAINER */
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        /* PRODUCT CARD */
+        .card {
+            background-color: white;
+            width: 250px;
+            height: 390px;
+            padding: 18px;
+            border: 1px solid #e1d6f5;
+            border-radius: 15px;
+            margin: 5px;
+            box-sizing: border-box;
+            box-shadow: 0 5px 15px rgba(65, 39, 110, 0.08);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            border: 1px solid #9069d5;
+            box-shadow: 0 10px 22px rgba(65, 39, 110, 0.15);
+        }
+
+        /* PRODUCT IMAGE */
+        .product-image {
+            background-color: #eee7ff;
+            width: 100%;
+            height: 150px;
+            border-radius: 10px;
+            font-size: 65px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 18px;
+        }
+
+        /* PRODUCT DETAILS */
+        .card h3 {
+            color: #49318e;
+            font-size: 19px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #77708b;
+            font-size: 14px;
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+
+        .rating {
+            color: #e99c39;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .price {
+            color: #df5687;
+            font-size: 21px;
+            font-weight: bold;
+            margin-bottom: 13px;
+        }
+
+        .old-price {
+            color: #999;
+            font-size: 13px;
+            text-decoration: line-through;
+        }
+
+        /* OFFER BANNER */
+        .offer {
+            margin: 50px 8%;
+            padding: 40px 20px;
+            background: linear-gradient(120deg, #f4d9f0, #e2d5ff);
+            text-align: center;
+            border-radius: 15px;
+        }
+
+        .offer h2 {
+            color: #7044c8;
+            font-size: 29px;
+            margin-bottom: 12px;
+        }
+
+        .offer p {
+            color: #65547f;
+            margin-bottom: 20px;
+        }
+
+        /* WHY CHOOSE US */
+        .features {
+            padding: 50px 8%;
+            text-align: center;
+        }
+
+        .features h2 {
+            color: #49318e;
+            margin-bottom: 30px;
+            font-size: 29px;
+        }
+
+        .feature-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .feature {
+            background-color: white;
+            width: 230px;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #e4d9f5;
+        }
+
+        .feature h3 {
+            color: #7044c8;
+            margin: 12px 0;
+        }
+
+        .feature p {
+            color: #77708b;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .feature-icon {
+            font-size: 35px;
+        }
+
+        /* NEWSLETTER */
+        .newsletter {
+            background-color: #e9e1fa;
+            padding: 45px 20px;
+            text-align: center;
+        }
+
+        .newsletter h2 {
+            color: #49318e;
+            margin-bottom: 12px;
+        }
+
+        .newsletter p {
+            color: #70648a;
+            margin-bottom: 20px;
+        }
+
+        .newsletter input {
+            padding: 13px;
+            width: 280px;
+            border: 1px solid #c5b3e8;
+            border-radius: 7px;
+            margin: 8px;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #21183d;
+            color: white;
+            padding: 40px 8% 20px;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .footer-box {
+            width: 220px;
+        }
+
+        .footer-box h3 {
+            color: #c5a5ff;
+            margin-bottom: 15px;
+        }
+
+        .footer-box p {
+            color: #c9c0dc;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .copyright {
+            text-align: center;
+            border-top: 1px solid #51436f;
+            margin-top: 30px;
+            padding-top: 20px;
+            color: #bdb2d4;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 650px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .card {
+                width: 90%;
+            }
+
+            .newsletter input {
+                width: 90%;
+            }
+
+            .footer-box {
+                width: 100%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+
+        <h2>✦ NOVA STORE</h2>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#products">Products</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <header class="hero" id="home">
+
+        <h1>Discover Your Style</h1>
+
+        <p>
+            Welcome to NOVA Store – your destination for
+            premium products and amazing shopping experiences.
+        </p>
+
+        <p>Quality • Style • Comfort • Innovation</p>
+
+        <button onclick="location.href='#products'">
+            Explore Products →
+        </button>
+
+    </header>
+
+
+    <!-- CATEGORIES -->
+    <section class="categories" id="categories">
+
+        <h2>Shop By Category</h2>
+
+        <p class="subtitle">
+            Find everything you need in one place.
+        </p>
+
+        <div class="category-container">
+
+            <div class="category">
+                <div class="category-icon">🎧</div>
+                <h3>Electronics</h3>
+            </div>
+
+            <div class="category">
+                <div class="category-icon">👗</div>
+                <h3>Fashion</h3>
+            </div>
+
+            <div class="category">
+                <div class="category-icon">⌚</div>
+                <h3>Accessories</h3>
+            </div>
+
+            <div class="category">
+                <div class="category-icon">🎒</div>
+                <h3>Bags</h3>
+            </div>
+
+            <div class="category">
+                <div class="category-icon">👟</div>
+                <h3>Footwear</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="products" id="products">
+
+        <h2>Our Featured Products</h2>
+
+        <p class="subtitle">
+            Explore our handpicked collection of popular products.
+        </p>
+
+        <div class="container">
+
+
+            <!-- PRODUCT 1 -->
+            <div class="card">
+
+                <div class="product-image">🎧</div>
+
+                <h3>Wireless Headphones</h3>
+
+                <p>
+                    Enjoy high-quality sound with
+                    comfortable wireless headphones.
+                </p>
+
+                <div class="rating">★★★★★ (4.8)</div>
+
+                <div class="price">
+                    ₹1,499 <span class="old-price">₹2,199</span>
+                </div>
+
+                <button>Buy Now</button>
+
+            </div>
+
+
+            <!-- PRODUCT 2 -->
+            <div class="card">
+
+                <div class="product-image">⌚</div>
+
+                <h3>Smart Watch</h3>
+
+                <p>
+                    Track your activities and stay
+                    connected with smart technology.
+                </p>
+
+                <div class="rating">★★★★★ (4.7)</div>
+
+                <div class="price">
+                    ₹2,499 <span class="old-price">₹3,499</span>
+                </div>
+
+                <button>Buy Now</button>
+
+            </div>
+
+
+            <!-- PRODUCT 3 -->
+            <div class="card">
+
+                <div class="product-image">👟</div>
+
+                <h3>Running Shoes</h3>
+
+                <p>
+                    Lightweight and comfortable shoes
+                    for your everyday activities.
+                </p>
+
+                <div class="rating">★★★★☆ (4.5)</div>
+
+                <div class="price">
+                    ₹1,999 <span class="old-price">₹2,799</span>
+                </div>
+
+                <button>Buy Now</button>
+
+            </div>
+
+
+            <!-- PRODUCT 4 -->
+            <div class="card">
+
+                <div class="product-image">🎒</div>
+
+                <h3>Travel Backpack</h3>
+
+                <p>
+                    Spacious, stylish and perfect
+                    for college and travelling.
+                </p>
+
+                <div class="rating">★★★★★ (4.9)</div>
+
+                <div class="price">
+                    ₹999 <span class="old-price">₹1,499</span>
+                </div>
+
+                <button>Buy Now</button>
+
+            </div>
+
+
+            <!-- PRODUCT 5 -->
+            <div class="card">
+
+                <div class="product-image">📷</div>
+
+                <h3>Digital Camera</h3>
+
+                <p>
+                    Capture beautiful memories
+                    with clear and detailed pictures.
+                </p>
+
+                <div class="rating">★★★★☆ (4.6)</div>
+
+                <div class="price">
+                    ₹5,999 <span class="old-price">₹7,499</span>
+                </div>
+
+                <button>Buy Now</button>
+
+            </div>
+
+
+            <!-- PRODUCT 6 -->
+            <div class="card">
+
+                <div class="product-image">💻</div>
+
+                <h3>Laptop</h3>
+
+                <p>
+                    A powerful everyday device for
+                    study, work and entertainment.
+                </p>
+
+                <div class="rating">★★★★★ (4.8)</div>
+
+                <div class="price">
+                    ₹42,999 <span class="old-price">₹49,999</span>
+                </div>
+
+                <button>Buy Now</button>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- SPECIAL OFFER -->
+    <section class="offer">
+
+        <h2>Special Shopping Offer!</h2>
+
+        <p>
+            Get exciting deals and discounts on selected products.
+            Make your shopping experience more rewarding.
+        </p>
+
+        <button onclick="location.href='#products'">
+            Shop Now →
+        </button>
+
+    </section>
+
+
+    <!-- WHY CHOOSE US -->
+    <section class="features">
+
+        <h2>Why Choose NOVA?</h2>
+
+        <p class="subtitle">
+            We make online shopping simple and convenient.
+        </p>
+
+        <div class="feature-container">
+
+            <div class="feature">
+
+                <div class="feature-icon">🚚</div>
+
+                <h3>Fast Delivery</h3>
+
+                <p>
+                    Get your favourite products
+                    delivered conveniently.
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="feature-icon">🔒</div>
+
+                <h3>Secure Shopping</h3>
+
+                <p>
+                    Enjoy a simple and safe
+                    shopping experience.
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="feature-icon">💎</div>
+
+                <h3>Premium Quality</h3>
+
+                <p>
+                    Explore carefully selected
+                    products for everyday use.
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="feature-icon">💬</div>
+
+                <h3>Customer Support</h3>
+
+                <p>
+                    We are here to help you
+                    with your shopping queries.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter" id="contact">
+
+        <h2>Stay Updated With NOVA!</h2>
+
+        <p>
+            Subscribe to receive updates about new products
+            and exciting shopping offers.
+        </p>
+
+        <input type="email" placeholder="Enter your email address">
+
+        <button>Subscribe</button>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-box">
+
+                <h3>✦ NOVA STORE</h3>
+
+                <p>
+                    Your one-stop destination for
+                    quality products, modern style
+                    and a better shopping experience.
+                </p>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Quick Links</h3>
+
+                <p>
+                    Home<br>
+                    About Us<br>
+                    Products<br>
+                    Categories
+                </p>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Customer Support</h3>
+
+                <p>
+                    Help Center<br>
+                    FAQs<br>
+                    Privacy Policy<br>
+                    Return Policy
+                </p>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Contact Us</h3>
+
+                <p>
+                    Email: support@nova.com<br>
+                    Phone: +91 98765 43210<br>
+                    India
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            <p>
+                © 2026 NOVA Store. All Rights Reserved.
+            </p>
+
+            <p>
+                Designed with Creativity and Passion.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

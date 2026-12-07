@@ -1,0 +1,30 @@
+# ABC College – Student Portal
+
+## About
+An HTML5 college portal that provides academic information, semester-wise course lists, grading details, student registration, and feedback facilities.
+
+## Concepts Used
+- HTML5 document structure
+- Semantic elements (`header`, `nav`, `main`, `section`, `footer`)
+- Metadata and favicon
+- Navigation using hyperlinks
+- Tables and table captions
+- Ordered and unordered lists
+- Adding images with alternative text
+- Student registration forms
+- Feedback forms with dropdowns and textareas
+- Form validation using `required`
+- Labels and input fields
+- Buttons (`Save`, `Submit`, `Send Feedback`)
+- Text formatting using `strong`
+- HTML comments
+- Element identification using `id`
+
+## Tags Used
+`html`, `head`, `meta`, `title`, `link`, `body`, `header`, `nav`, `a`, `main`, `section`, `h1`, `h2`, `p`, `table`, `caption`, `tr`, `th`, `td`, `ol`, `ul`, `li`, `img`, `strong`, `form`, `fieldset`, `label`, `input`, `select`, `option`, `textarea`, `button`, `br`, `footer`
+
+## Attributes Used
+`lang`, `charset`, `name`, `content`, `href`, `rel`, `type`, `src`, `alt`, `height`, `align`, `id`, `border`, `cellpadding`, `cellspacing`, `width`, `valign`, `for`, `required`, `size`, `placeholder`, `rows`, `cols`
+
+## Technology
+- HTML5

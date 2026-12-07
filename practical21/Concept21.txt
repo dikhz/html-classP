@@ -1,0 +1,18 @@
+# CAMPUS EVENTS – COLLEGE EVENTS WEBPAGE
+
+## 1. Project Overview
+The Campus Events webpage is a college event information website designed to display upcoming events, celebrations, competitions, and important announcements.
+
+The webpage allows students to explore different college events and view their dates and descriptions. It is developed using HTML and CSS with a responsive layout that adjusts to different screen sizes.
+
+The design uses a combination of dark blue, white, and light backgrounds to create a clean and professional appearance.
+
+## 2. What the Webpage Shows
+
+### A. Header and Navigation Bar
+- Displays the website title **Campus Events**.
+- Contains four navigation links:
+  - Home
+  - Events
+  - Notices
+  - Contact

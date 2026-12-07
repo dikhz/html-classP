@@ -1,0 +1,82 @@
+# MY CREATIVE PORTFOLIO WEBPAGE
+
+## 1. Project Overview
+The Creative Portfolio webpage is a personal website designed to introduce an individual, display their projects, highlight their skills, and provide a contact section. It presents information in a clean and organized layout using HTML and CSS.
+
+The webpage uses a purple-themed design with interactive hover effects and responsive styling.
+
+## 2. What the Webpage Shows
+
+### A. Header
+- Displays the title **MY CREATIVE PORTFOLIO**.
+- Includes the tagline "Turning Ideas Into Creative Designs".
+- Uses a purple background with white text.
+- A sparkle symbol is added after the heading using CSS.
+
+### B. Navigation Bar
+Contains five navigation links:
+- Home
+- About
+- Projects
+- Skills
+- Contact
+
+The links take users to their respective sections on the same webpage. A hover effect changes the link color and adds an underline.
+
+### C. Home / Introduction Section
+- Welcomes visitors to the portfolio.
+- Introduces the person as a student interested in technology, programming, and web development.
+- Briefly describes their interest in learning and creating digital projects.
+
+### D. About Me Section
+- Describes the person's interest in exploring new technologies.
+- Explains their goals of improving programming knowledge, developing applications, and becoming a skilled software developer.
+
+### E. My Projects Section
+Displays three project cards:
+
+1. **Portfolio Website:** A personal website created using HTML and CSS.
+2. **Resource Library:** A website for organizing programming notes and learning resources.
+3. **Student Portal:** A student information webpage designed using basic web technologies.
+
+Each card has a hover effect that changes its background and moves it slightly upward.
+
+### F. My Skills Section
+Displays the following skills in separate styled boxes:
+- HTML
+- CSS
+- C Programming
+- Problem Solving
+- Git and GitHub
+
+The skill boxes change their background and text color when hovered over.
+
+### G. Contact Me Section
+- Contains a short message inviting visitors to connect.
+- Includes input fields for name and email.
+- Provides a text area for writing a message.
+- Includes a Send Message submit button.
+
+The form demonstrates the visual structure of a contact form; no backend message-processing functionality is included in the HTML.
+
+### H. Footer
+Displays:
+- Portfolio title
+- "Designed with HTML and CSS"
+- "Learn • Create • Explore"
+- Copyright information for 2026
+
+## 3. Technologies and HTML/CSS Elements Used
+
+### HTML Elements
+- `<html>` – Defines the HTML document.
+- `<head>` – Contains the title and CSS styling.
+- `<title>` – Sets the webpage title.
+- `<style>` – Contains internal CSS.
+- `<body>` – Contains all visible webpage content.
+- `<div>` – Groups content into sections and cards.
+- `<h1>`, `<h2>`, `<h3>` – Define headings.
+- `<p>` – Displays paragraphs.
+- `<a>` – Creates navigation links.
+- `<form>` – Creates the contact form.
+-

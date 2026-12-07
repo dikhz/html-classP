@@ -1,0 +1,126 @@
+# COLLEGE PROJECT DESCRIPTION
+
+## Project Title: Student Portal
+
+### 1. Project Overview
+
+This project is a Student Portal website developed using HTML, CSS, and Bootstrap 5. It provides a simple platform where students can view academic information, explore available courses, register for courses, read announcements, and contact the student support department.
+
+The website has a clean and user-friendly interface with a responsive layout that adjusts to different screen sizes.
+
+### 2. What the Webpage Shows
+
+**Navigation Bar:**
+
+The navigation bar displays the Student Portal name and five navigation links:
+
+- Home
+- Dashboard
+- Courses
+- Registration
+- Contact
+
+These links allow users to move between different sections of the webpage.
+
+**Home Section:**
+
+The home section welcomes users with the heading "Welcome to Student Portal!" and the message "Your one-stop destination for academic information, courses and student activities."
+
+It also contains an "Explore Dashboard" button that takes users to the dashboard section.
+
+**Student Dashboard:**
+
+This section displays four cards containing student-related information:
+
+1. Total Courses – Displays 06 courses enrolled.
+2. Assignments – Displays 12 completed tasks.
+3. Attendance – Displays 85% overall attendance.
+4. Achievements – Displays 08 badges earned.
+
+Each card uses an icon and different text colors to make the information easy to understand.
+
+**Available Courses:**
+
+This section displays three available courses in separate cards:
+
+1. C Programming – Covers programming fundamentals, logic, and problem-solving.
+2. Web Development – Covers HTML, CSS, and modern website development.
+3. Mathematics – Focuses on analytical thinking and mathematical skills.
+
+Each course card contains an "Enroll Now" button that takes users to the registration form.
+
+**Student Registration Form:**
+
+This section allows students to enter their personal details for registration.
+
+The form includes:
+
+- Full Name – A text field to enter the student's name.
+- Email Address – An email field to enter the student's email.
+- Phone Number – A telephone input field.
+- Date of Birth – A date input field.
+- Select Course – A dropdown menu to select a course.
+- Gender – A dropdown menu to select gender.
+- Address – A text area to enter the student's address.
+- Terms and Conditions – A checkbox to accept the registration terms.
+
+It also contains two buttons:
+
+- Register Now – Submits the form.
+- Reset Form – Clears the entered information.
+
+**Latest Announcements:**
+
+This section displays two announcement cards:
+
+1. Examination Notice – Informs students that semester examination dates have been announced.
+2. College Event – Announces that registration for the annual technical fest is open.
+
+**Contact Section:**
+
+This section displays a message asking users if they need assistance. It includes a "Contact Support" button that opens an email link to the student support department.
+
+**Footer:**
+
+The footer displays the Student Portal name, the tagline "Learn • Grow • Achieve", and copyright information.
+
+### 3. Technologies and HTML/CSS Elements Used
+
+The website is developed using HTML, CSS, and Bootstrap 5.
+
+**HTML Elements Used:**
+
+- `<!DOCTYPE html>` – Declares the HTML document type.
+- `<html>` – Contains the entire webpage.
+- `<head>` – Stores page information and metadata.
+- `<meta>` – Defines character encoding and viewport settings.
+- `<title>` – Sets the browser tab title.
+- `<link>` – Connects the Bootstrap CSS file.
+- `<style>` – Contains internal CSS styling.
+- `<body>` – Contains the visible webpage content.
+- `<nav>` – Creates the navigation bar.
+- `<div>` – Groups related elements.
+- `<section>` – Divides the webpage into different sections.
+- `<header>` – Not used in this project; the navigation bar is used at the top.
+- `<a>` – Creates hyperlinks.
+- `<h1>`, `<h2>`, `<h3>`, `<h4>`, `<h5>` – Display headings.
+- `<p>` – Displays paragraphs.
+- `<form>` – Creates the registration form.
+- `<label>` – Defines labels for form fields.
+- `<input>` – Creates input fields.
+- `<select>` and `<option>` – Create dropdown menus.
+- `<textarea>` – Allows users to enter longer text.
+- `<button>` – Creates form buttons.
+- `<footer>` – Defines the bottom section of the webpage.
+- `<small>` – Displays smaller text.
+
+**CSS Properties Used:**
+
+- `background` – Sets background colors.
+- `color` – Sets text colors.
+- `font-family` – Defines the font.
+- `border-radius` – Creates rounded corners.
+- `transition` – Adds smooth transition effects.
+- `transform` – Moves the course and dashboard cards when hovered.
+- `box-shadow` – Adds shadow effects to cards.
+- `@media` – Applies responsive

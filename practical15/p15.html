@@ -1,0 +1,744 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEWS24 - Latest News Portal</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #222;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Header */
+        header {
+            background-color: #14213d;
+            color: white;
+            padding: 22px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            color: #fca311;
+        }
+
+        header p {
+            color: #dbe2ef;
+            font-size: 14px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #ffffff;
+            padding: 17px 7%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 35px;
+            flex-wrap: wrap;
+            box-shadow: 0 2px 8px #00000010;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #14213d;
+            font-weight: bold;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #fca311;
+        }
+
+        /* Breaking News */
+        .breaking {
+            background-color: #e63946;
+            color: white;
+            padding: 13px 7%;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .breaking strong {
+            background-color: white;
+            color: #e63946;
+            padding: 7px 12px;
+            border-radius: 4px;
+        }
+
+        .breaking p {
+            font-size: 15px;
+        }
+
+        /* Main Layout */
+        .container {
+            padding: 35px 7%;
+            display: flex;
+            gap: 30px;
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+
+        .main-content {
+            flex: 3;
+            min-width: 280px;
+        }
+
+        .sidebar {
+            flex: 1;
+            min-width: 240px;
+        }
+
+        /* Main Headline */
+        .headline {
+            background-color: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px #00000012;
+            margin-bottom: 35px;
+        }
+
+        .headline-image {
+            height: 300px;
+            background-color: #dbeafe;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 100px;
+        }
+
+        .headline-info {
+            padding: 25px;
+        }
+
+        .category {
+            display: inline-block;
+            background-color: #e63946;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .headline-info h2 {
+            font-size: 28px;
+            color: #14213d;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+
+        .headline-info p {
+            color: #666;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        .date {
+            color: #888;
+            font-size: 13px;
+        }
+
+        /* Section Heading */
+        .section-heading {
+            color: #14213d;
+            font-size: 25px;
+            border-left: 5px solid #fca311;
+            padding-left: 12px;
+            margin-bottom: 22px;
+        }
+
+        /* News Cards */
+        .news-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .news-card {
+            flex: 1;
+            min-width: 220px;
+            max-width: 320px;
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 12px #00000010;
+            transition: 0.3s;
+        }
+
+        .news-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 7px 18px #00000020;
+        }
+
+        .news-image {
+            height: 155px;
+            background-color: #dbeafe;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 65px;
+        }
+
+        .news-info {
+            padding: 18px;
+        }
+
+        .news-info h3 {
+            color: #14213d;
+            font-size: 18px;
+            line-height: 1.5;
+            margin-bottom: 10px;
+        }
+
+        .news-info p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 12px;
+        }
+
+        .read-more {
+            color: #e63946;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .read-more:hover {
+            text-decoration: underline;
+        }
+
+        /* News Categories */
+        .category-section {
+            margin-top: 40px;
+        }
+
+        /* Sidebar */
+        .sidebar-box {
+            background-color: white;
+            padding: 22px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px #00000010;
+            margin-bottom: 25px;
+        }
+
+        .sidebar-box h2 {
+            color: #14213d;
+            font-size: 21px;
+            border-bottom: 2px solid #fca311;
+            padding-bottom: 12px;
+            margin-bottom: 15px;
+        }
+
+        .trending-item {
+            padding: 14px 0;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        .trending-item:last-child {
+            border-bottom: none;
+        }
+
+        .trending-item h3 {
+            font-size: 15px;
+            color: #333;
+            margin-bottom: 7px;
+            line-height: 1.5;
+        }
+
+        .trending-item p {
+            font-size: 12px;
+            color: #999;
+        }
+
+        /* Advertisement */
+        .advertisement {
+            min-height: 180px;
+            background-color: #dbeafe;
+            color: #14213d;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 10px;
+            border-radius: 10px;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .advertisement h3 {
+            font-size: 22px;
+        }
+
+        .advertisement p {
+            color: #555;
+        }
+
+        /* Newsletter */
+        .newsletter {
+            background-color: #14213d;
+            color: white;
+            padding: 45px 7%;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .newsletter h2 {
+            font-size: 29px;
+            color: #fca311;
+            margin-bottom: 12px;
+        }
+
+        .newsletter p {
+            color: #dbe2ef;
+            margin-bottom: 22px;
+        }
+
+        .newsletter input {
+            width: 280px;
+            max-width: 100%;
+            padding: 13px;
+            border: none;
+            border-radius: 5px;
+            margin: 5px;
+        }
+
+        .newsletter button {
+            padding: 13px 22px;
+            background-color: #fca311;
+            color: #14213d;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .newsletter button:hover {
+            background-color: white;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0b132b;
+            color: white;
+            padding: 35px 7%;
+            text-align: center;
+        }
+
+        footer h2 {
+            color: #fca311;
+            margin-bottom: 12px;
+        }
+
+        footer p {
+            color: #bdc5d5;
+            margin: 8px 0;
+            font-size: 14px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav {
+                gap: 18px;
+            }
+
+            .container {
+                flex-direction: column;
+            }
+
+            .main-content,
+            .sidebar {
+                width: 100%;
+            }
+
+            .headline-image {
+                height: 210px;
+            }
+
+            .headline-info h2 {
+                font-size: 22px;
+            }
+
+            .news-card {
+                max-width: 100%;
+            }
+
+            .newsletter input {
+                width: 100%;
+            }
+
+            .breaking {
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div>
+            <h1>NEWS24</h1>
+            <p>Your World. Your News. Your Voice.</p>
+        </div>
+
+        <p>Monday, 23 November 2026</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#latest">Latest News</a>
+        <a href="#technology">Technology</a>
+        <a href="#sports">Sports</a>
+        <a href="#business">Business</a>
+        <a href="#entertainment">Entertainment</a>
+    </nav>
+
+    <!-- Breaking News -->
+    <div class="breaking">
+        <strong>BREAKING NEWS</strong>
+        <p>Stay connected with the latest headlines and important updates.</p>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container" id="home">
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Main Headline -->
+            <div class="headline">
+
+                <div class="headline-image">
+                    📰
+                </div>
+
+                <div class="headline-info">
+                    <span class="category">TOP STORY</span>
+
+                    <h2>Technology Continues to Transform the Modern World</h2>
+
+                    <p>
+                        From artificial intelligence to digital communication,
+                        new technologies are changing the way people learn,
+                        work and connect with one another.
+                    </p>
+
+                    <span class="date">23 November 2026 | 10:30 AM</span>
+                </div>
+
+            </div>
+
+            <!-- Latest News -->
+            <section id="latest">
+
+                <h2 class="section-heading">Latest News</h2>
+
+                <div class="news-container">
+
+                    <div class="news-card">
+                        <div class="news-image">🌍</div>
+
+                        <div class="news-info">
+                            <span class="category">WORLD</span>
+
+                            <h3>Global Cooperation and Innovation</h3>
+
+                            <p>
+                                Countries continue working together on
+                                technology, education and environmental issues.
+                            </p>
+
+                            <a href="#home" class="read-more">Read More →</a>
+                        </div>
+                    </div>
+
+                    <div class="news-card">
+                        <div class="news-image">🎓</div>
+
+                        <div class="news-info">
+                            <span class="category">EDUCATION</span>
+
+                            <h3>Digital Learning in Modern Education</h3>
+
+                            <p>
+                                Online learning tools are creating new
+                                opportunities for students and teachers.
+                            </p>
+
+                            <a href="#home" class="read-more">Read More →</a>
+                        </div>
+                    </div>
+
+                    <div class="news-card">
+                        <div class="news-image">🌱</div>
+
+                        <div class="news-info">
+                            <span class="category">ENVIRONMENT</span>
+
+                            <h3>Growing Awareness About Clean Energy</h3>
+
+                            <p>
+                                Renewable energy and sustainability remain
+                                important topics around the world.
+                            </p>
+
+                            <a href="#home" class="read-more">Read More →</a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Technology -->
+            <section class="category-section" id="technology">
+
+                <h2 class="section-heading">Technology News</h2>
+
+                <div class="news-container">
+
+                    <div class="news-card">
+                        <div class="news-image">🤖</div>
+
+                        <div class="news-info">
+                            <span class="category">TECHNOLOGY</span>
+
+                            <h3>Artificial Intelligence and Its Future</h3>
+
+                            <p>
+                                AI is becoming an important part of
+                                healthcare, education and software development.
+                            </p>
+
+                            <a href="#home" class="read-more">Read More →</a>
+                        </div>
+                    </div>
+
+                    <div class="news-card">
+                        <div class="news-image">💻</div>
+
+                        <div class="news-info">
+                            <span class="category">TECHNOLOGY</span>
+
+                            <h3>New Developments in Computer Science</h3>
+
+                            <p>
+                                Developers are exploring new tools and
+                                programming technologies.
+                            </p>
+
+                            <a href="#home" class="read-more">Read More →</a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Sports -->
+            <section class="category-section" id="sports">
+
+                <h2 class="section-heading">Sports News</h2>
+
+                <div class="news-container">
+
+                    <div class="news-card">
+                        <div class="news-image">🏏</div>
+
+                        <div class="news-info">
+                            <span class="category">CRICKET</span>
+
+                            <h3>Cricket Continues to Excite Fans</h3>
+
+                            <p>
+                                Cricket remains one of the most followed
+                                sports among fans across the globe.
+                            </p>
+
+                            <a href="#home" class="read-more">Read More →</a>
+                        </div>
+                    </div>
+
+                    <div class="news-card">
+                        <div class="news-image">⚽</div>
+
+                        <div class="news-info">
+                            <span class="category">FOOTBALL</span>
+
+                            <h3>Football Brings Fans Together</h3>
+
+                            <p>
+                                Football competitions continue to attract
+                                millions of viewers worldwide.
+                            </p>
+
+                            <a href="#home" class="read-more">Read More →</a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Business -->
+            <section class="category-section" id="business">
+
+                <h2 class="section-heading">Business News</h2>
+
+                <div class="news-container">
+
+                    <div class="news-card">
+                        <div class="news-image">📈</div>
+
+                        <div class="news-info">
+                            <span class="category">BUSINESS</span>
+
+                            <h3>Startups and Entrepreneurship</h3>
+
+                            <p>
+                                New businesses are exploring innovative
+                                ideas and digital opportunities.
+                            </p>
+
+                            <a href="#home" class="read-more">Read More →</a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Entertainment -->
+            <section class="category-section" id="entertainment">
+
+                <h2 class="section-heading">Entertainment News</h2>
+
+                <div class="news-container">
+
+                    <div class="news-card">
+                        <div class="news-image">🎬</div>
+
+                        <div class="news-info">
+                            <span class="category">ENTERTAINMENT</span>
+
+                            <h3>Movies and Digital Entertainment</h3>
+
+                            <p>
+                                Streaming platforms and cinema continue
+                                to shape entertainment experiences.
+                            </p>
+
+                            <a href="#home" class="read-more">Read More →</a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="sidebar-box">
+
+                <h2>🔥 Trending News</h2>
+
+                <div class="trending-item">
+                    <h3>How Artificial Intelligence Is Changing Daily Life</h3>
+                    <p>Technology | 10:30 AM</p>
+                </div>
+
+                <div class="trending-item">
+                    <h3>Important Developments in Global Education</h3>
+                    <p>Education | 11:15 AM</p>
+                </div>
+
+                <div class="trending-item">
+                    <h3>Sports and Entertainment Around the World</h3>
+                    <p>Sports | 12:00 PM</p>
+                </div>
+
+                <div class="trending-item">
+                    <h3>Business Innovation and New Startups</h3>
+                    <p>Business | 1:00 PM</p>
+                </div>
+
+            </div>
+
+            <div class="advertisement">
+                <h3>ADVERTISEMENT</h3>
+                <p>Your advertisement could appear here.</p>
+                <span style="font-size: 40px;">📢</span>
+            </div>
+
+        </aside>
+
+    </div>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+
+        <h2>Subscribe to NEWS24</h2>
+
+        <p>
+            Get the latest headlines and important updates
+            delivered to your inbox.
+        </p>
+
+        <form onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit">Subscribe</button>
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <h2>NEWS24</h2>
+
+        <p>Your World. Your News. Your Voice.</p>
+
+        <p>About Us | Contact Us | Privacy Policy | Terms & Conditions</p>
+
+        <p>Email: contact@news24.example</p>
+
+        <p>© 2026 NEWS24. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>

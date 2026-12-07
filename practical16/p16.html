@@ -1,0 +1,814 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Studio | Design Beyond Limits</title>
+
+    <style>
+        /* Universal Selector */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #f8f7ff;
+            color: #25213b;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #211d35;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav h1 {
+            color: #b8a2ff;
+            font-size: 28px;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        /* Pseudo-class: Hover */
+        nav ul li a:hover {
+            color: #b8a2ff;
+        }
+
+        /* Pseudo-element: After */
+        nav ul li a::after {
+            content: "";
+            display: block;
+            width: 0;
+            height: 2px;
+            background-color: #b8a2ff;
+            transition: width 0.3s;
+            margin-top: 5px;
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 470px;
+            padding: 70px 8%;
+            background: linear-gradient(120deg, #e8e0ff, #f7eaff);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 35px;
+            flex-wrap: wrap;
+        }
+
+        .hero-content {
+            flex: 1;
+            min-width: 270px;
+        }
+
+        .hero-content .tag {
+            color: #7854d8;
+            font-weight: bold;
+            margin-bottom: 18px;
+            letter-spacing: 2px;
+        }
+
+        .hero-content h2 {
+            font-size: 48px;
+            color: #211d35;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        /* Pseudo-element: Before */
+        .hero-content h2::before {
+            content: "✦ ";
+            color: #8b5cf6;
+        }
+
+        /* Pseudo-element: After */
+        .hero-content h2::after {
+            content: " ✦";
+            color: #8b5cf6;
+        }
+
+        .hero-content p {
+            color: #625d76;
+            font-size: 17px;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            max-width: 550px;
+        }
+
+        .hero-content button {
+            background-color: #7651d5;
+            color: white;
+            padding: 14px 28px;
+            border: none;
+            border-radius: 7px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        /* Pseudo-class: Hover */
+        .hero-content button:hover {
+            background-color: #211d35;
+            transform: translateY(-4px);
+        }
+
+        .hero-art {
+            flex: 1;
+            min-width: 250px;
+            min-height: 270px;
+            background-color: #c9b7ff;
+            border-radius: 25px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 100px;
+            position: relative;
+        }
+
+        /* Decorative Before Element */
+        .hero-art::before {
+            content: "CREATIVE";
+            position: absolute;
+            top: 18px;
+            left: 20px;
+            font-size: 13px;
+            letter-spacing: 3px;
+            color: #49318a;
+            font-weight: bold;
+        }
+
+        /* Decorative After Element */
+        .hero-art::after {
+            content: "IDEAS MATTER";
+            position: absolute;
+            bottom: 18px;
+            right: 20px;
+            font-size: 12px;
+            letter-spacing: 2px;
+            color: #49318a;
+        }
+
+        /* Common Sections */
+        .section {
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 34px;
+            color: #211d35;
+            margin-bottom: 15px;
+        }
+
+        /* Pseudo-element: Before */
+        .section-title::before {
+            content: "";
+            display: inline-block;
+            width: 35px;
+            height: 4px;
+            background-color: #8b5cf6;
+            margin-right: 12px;
+            vertical-align: middle;
+        }
+
+        /* Pseudo-element: After */
+        .section-title::after {
+            content: "";
+            display: inline-block;
+            width: 35px;
+            height: 4px;
+            background-color: #8b5cf6;
+            margin-left: 12px;
+            vertical-align: middle;
+        }
+
+        .section-description {
+            color: #77718c;
+            line-height: 1.7;
+            margin-bottom: 35px;
+        }
+
+        /* About Section */
+        .about-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 35px;
+            flex-wrap: wrap;
+            text-align: left;
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 260px;
+        }
+
+        .about-text h2 {
+            color: #7651d5;
+            font-size: 28px;
+            margin-bottom: 18px;
+        }
+
+        .about-text p {
+            color: #625d76;
+            line-height: 1.9;
+            margin-bottom: 15px;
+        }
+
+        /* Pseudo-element: First Letter */
+        .about-text p::first-letter {
+            font-size: 25px;
+            color: #7651d5;
+            font-weight: bold;
+        }
+
+        .about-box {
+            flex: 1;
+            min-width: 260px;
+            background-color: #eee9ff;
+            padding: 35px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .about-box span {
+            font-size: 65px;
+        }
+
+        .about-box h3 {
+            color: #49318a;
+            margin: 15px 0;
+        }
+
+        .about-box p {
+            color: #625d76;
+            line-height: 1.7;
+        }
+
+        /* Services */
+        .services {
+            background-color: #eeeaff;
+        }
+
+        .service-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .service-card {
+            flex: 1;
+            min-width: 220px;
+            max-width: 300px;
+            background-color: white;
+            padding: 30px 22px;
+            border-radius: 13px;
+            transition: 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Pseudo-class: nth-child */
+        .service-card:nth-child(2) {
+            background-color: #f8f4ff;
+        }
+
+        /* Pseudo-class: Hover */
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px #00000015;
+        }
+
+        .service-card span {
+            font-size: 45px;
+        }
+
+        .service-card h3 {
+            color: #49318a;
+            margin: 18px 0 12px;
+        }
+
+        .service-card p {
+            color: #77718c;
+            line-height: 1.6;
+        }
+
+        /* Pseudo-element: Before */
+        .service-card::before {
+            content: "";
+            position: absolute;
+            width: 65px;
+            height: 65px;
+            background-color: #e5dcff;
+            border-radius: 50%;
+            top: -30px;
+            right: -25px;
+        }
+
+        /* Projects */
+        .project-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .project-card {
+            flex: 1;
+            min-width: 220px;
+            max-width: 300px;
+            background-color: white;
+            border-radius: 13px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px #00000010;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: scale(1.03);
+        }
+
+        .project-image {
+            height: 165px;
+            background-color: #ded3ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 65px;
+        }
+
+        .project-info {
+            padding: 22px;
+            text-align: left;
+        }
+
+        .project-info h3 {
+            color: #49318a;
+            margin-bottom: 12px;
+        }
+
+        .project-info p {
+            color: #77718c;
+            line-height: 1.6;
+        }
+
+        /* Pseudo-element: After */
+        .project-info p::after {
+            content: " ✨";
+            color: #7651d5;
+        }
+
+        /* Team Section */
+        .team {
+            background-color: #eeeaff;
+        }
+
+        .team-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .team-card {
+            width: 220px;
+            background-color: white;
+            padding: 25px;
+            border-radius: 13px;
+            transition: 0.3s;
+        }
+
+        .team-card:hover {
+            background-color: #211d35;
+            color: white;
+        }
+
+        .team-card span {
+            font-size: 55px;
+        }
+
+        .team-card h3 {
+            margin: 15px 0 8px;
+            color: #7651d5;
+        }
+
+        .team-card p {
+            color: #77718c;
+        }
+
+        .team-card:hover p {
+            color: #ded3ff;
+        }
+
+        /* Contact */
+        .contact-container {
+            max-width: 600px;
+            margin: auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 13px;
+            box-shadow: 0 4px 15px #00000010;
+            text-align: left;
+        }
+
+        .contact-container label {
+            display: block;
+            margin-bottom: 8px;
+            color: #49318a;
+            font-weight: bold;
+        }
+
+        .contact-container input,
+        .contact-container textarea {
+            width: 100%;
+            padding: 13px;
+            margin-bottom: 20px;
+            border: 1px solid #d6d0e8;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        /* Pseudo-class: Focus */
+        .contact-container input:focus,
+        .contact-container textarea:focus {
+            outline: none;
+            border: 2px solid #7651d5;
+            background-color: #faf8ff;
+        }
+
+        /* Pseudo-element: Placeholder */
+        .contact-container input::placeholder,
+        .contact-container textarea::placeholder {
+            color: #aaa2bd;
+        }
+
+        .contact-container textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        .contact-container button {
+            padding: 13px 25px;
+            background-color: #7651d5;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .contact-container button:hover {
+            background-color: #211d35;
+        }
+
+        /* Pseudo-element: Selection */
+        ::selection {
+            background-color: #7651d5;
+            color: white;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #211d35;
+            color: white;
+            padding: 35px 8%;
+            text-align: center;
+        }
+
+        footer h2 {
+            color: #b8a2ff;
+            margin-bottom: 12px;
+        }
+
+        footer p {
+            color: #d4cde9;
+            margin: 8px 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav ul {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-content h2 {
+                font-size: 34px;
+            }
+
+            .about-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .service-card,
+            .project-card {
+                max-width: 100%;
+            }
+
+            .contact-container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h1>CreativeStudio.</h1>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <div class="tag">WELCOME TO CREATIVE STUDIO</div>
+
+            <h2>Design Beyond Limits</h2>
+
+            <p>
+                We turn creative ideas into beautiful digital experiences.
+                Our studio combines imagination, technology and design
+                to create meaningful solutions for modern businesses.
+            </p>
+
+            <button onclick="document.getElementById('services').scrollIntoView()">
+                Explore Services
+            </button>
+        </div>
+
+        <div class="hero-art">
+            🎨
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+
+        <h2 class="section-title">Who We Are</h2>
+
+        <p class="section-description">
+            Creativity is not just what we do. It is how we think.
+        </p>
+
+        <div class="about-container">
+
+            <div class="about-text">
+
+                <h2>We Create Digital Experiences</h2>
+
+                <p>
+                    Creative Studio is a design-focused team that believes
+                    every idea has the potential to become something amazing.
+                </p>
+
+                <p>
+                    Our approach combines creative thinking, modern design
+                    and technology to develop useful digital experiences.
+                </p>
+
+                <p>
+                    We focus on quality, originality and continuous
+                    improvement in everything we create.
+                </p>
+
+            </div>
+
+            <div class="about-box">
+                <span>💡</span>
+                <h3>Ideas Into Reality</h3>
+                <p>
+                    We believe great ideas deserve great designs.
+                    Our mission is to make digital experiences
+                    simple, creative and memorable.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services" id="services">
+
+        <h2 class="section-title">Our Services</h2>
+
+        <p class="section-description">
+            We provide creative solutions for modern digital needs.
+        </p>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <span>🎨</span>
+                <h3>Graphic Design</h3>
+                <p>
+                    Creative posters, logos, banners and visual
+                    designs for brands and businesses.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <span>💻</span>
+                <h3>Web Development</h3>
+                <p>
+                    Modern and responsive websites designed
+                    for different devices and users.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <span>📱</span>
+                <h3>UI/UX Design</h3>
+                <p>
+                    Simple and user-friendly interfaces
+                    that improve digital experiences.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+
+        <h2 class="section-title">Our Projects</h2>
+
+        <p class="section-description">
+            Explore some examples of our creative work.
+        </p>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <div class="project-image">🌐</div>
+
+                <div class="project-info">
+                    <h3>Business Website</h3>
+                    <p>
+                        A professional website layout for
+                        a growing digital business.
+                    </p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">📱</div>
+
+                <div class="project-info">
+                    <h3>Mobile App Design</h3>
+                    <p>
+                        A modern interface concept focused
+                        on simple navigation and usability.
+                    </p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🖼️</div>
+
+                <div class="project-info">
+                    <h3>Creative Branding</h3>
+                    <p>
+                        A visual identity concept designed
+                        to make a brand stand out.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Team -->
+    <section class="section team">
+
+        <h2 class="section-title">Meet Our Team</h2>
+
+        <p class="section-description">
+            The people behind our creative ideas.
+        </p>
+
+        <div class="team-container">
+
+            <div class="team-card">
+                <span>👩‍💻</span>
+                <h3>Sarah</h3>
+                <p>Web Developer</p>
+            </div>
+
+            <div class="team-card">
+                <span>👨‍🎨</span>
+                <h3>David</h3>
+                <p>Graphic Designer</p>
+            </div>
+
+            <div class="team-card">
+                <span>👩‍🚀</span>
+                <h3>Emma</h3>
+                <p>UI/UX Designer</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+
+        <h2 class="section-title">Contact Us</h2>
+
+        <p class="section-description">
+            Have an idea? Let's create something amazing together.
+        </p>
+
+        <div class="contact-container">
+
+            <form onsubmit="event.preventDefault(); alert('Thank you for contacting Creative Studio!');">
+
+                <label for="name">Your Name</label>
+                <input type="text" id="name"
+                       placeholder="Enter your full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                       placeholder="Enter your email" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message"
+                          placeholder="Write your message here..."
+                          required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <h2>CreativeStudio.</h2>
+
+        <p>Turning Imagination Into Innovation.</p>
+
+        <p>Contact: hello@creativestudio.example</p>
+
+        <p>© 2026 Creative Studio. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>

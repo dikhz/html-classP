@@ -1,0 +1,251 @@
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Portal</title>
+</head>
+<body>
+
+    <h1>Student Registration Portal</h1>
+
+    <form>
+        <table border="1" cellpadding="10" cellspacing="0" width="100%">
+
+            <tr>
+                <td>
+                    <label for="name">Student Name:</label><br>
+                    <input type="text" id="name" name="name"
+                    placeholder="Enter your Name" size="40">
+                </td>
+
+                <td>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email"
+                    placeholder="Student Email" size="40">
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="mobile">Mobile Number:</label><br>
+                    <input type="tel" id="mobile" name="mobile"
+                    placeholder="Enter Mobile Number" size="40">
+                </td>
+
+                <td>
+                    <label for="studentid">Student ID:</label><br>
+                    <input type="text" id="studentid" name="studentid"
+                    placeholder="Enter Student ID" size="40">
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="course">Course Name:</label><br>
+                    <select name="course" id="course">
+                        <option value="CSC">CSC</option>
+                        <option value="ECE">ECE</option>
+                        <option value="BBA">BBA</option>
+                        <option value="BCA">BCA</option>
+                        <option value="M.Tech">M.Tech</option>
+                    </select>
+                </td>
+
+                <td>
+                    <label for="password">Password:</label><br>
+                    <input type="password" id="password" name="password"
+                    placeholder="Enter your Password" size="40">
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="age">Age:</label><br>
+                    <input type="number" id="age" name="age"
+                    min="16" max="60" placeholder="Enter your age">
+                </td>
+
+                <td>
+                    <label for="bloodgroup">Blood Group:</label><br>
+                    <select name="bloodgroup" id="bloodgroup">
+                        <option value="A+">A+</option>
+                        <option value="A-">A-</option>
+                        <option value="B+">B+</option>
+                        <option value="B-">B-</option>
+                        <option value="AB+">AB+</option>
+                        <option value="AB-">AB-</option>
+                        <option value="O+">O+</option>
+                        <option value="O-">O-</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="fathername">Father Name:</label><br>
+                    <input type="text" id="fathername" name="fathername"
+                    placeholder="Enter Father Name" size="40">
+                </td>
+
+                <td>
+                    <label for="fatheremail">Father Email:</label><br>
+                    <input type="email" id="fatheremail" name="fatheremail"
+                    placeholder="Enter Father Email" size="40">
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="mothername">Mother Name:</label><br>
+                    <input type="text" id="mothername" name="mothername"
+                    placeholder="Enter Mother Name" size="40">
+                </td>
+
+                <td>
+                    <label for="motheremail">Mother Email:</label><br>
+                    <input type="email" id="motheremail" name="motheremail"
+                    placeholder="Enter Mother Email" size="40">
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="guardiancontact">Guardian Contact:</label><br>
+                    <input type="tel" id="guardiancontact" name="guardiancontact"
+                    placeholder="Enter Guardian Contact" size="40">
+                </td>
+
+                <td>
+                    <label for="studentphone">Student Phone Number:</label><br>
+                    <input type="tel" id="studentphone" name="studentphone"
+                    placeholder="Enter Student Phone Number" size="40">
+                </td>
+            </tr>
+
+            
+
+            <tr>
+                <td>
+                    <label for="emergencycontact">Emergency Contact Number:</label><br>
+                    <input type="tel" id="emergencycontact" name="emergencycontact"
+                    placeholder="Enter Emergency Contact Number" size="40">
+                </td>
+
+                <td>
+                    <h4>Residential Status</h4>
+                    <input type="radio" id="hostel" name="residential" value="Hostel">
+                    <label for="hostel">Hostel</label>
+
+                    <input type="radio" id="dayscholar" name="residential" value="Day Scholar">
+                    <label for="dayscholar">Day Scholar</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <h3>Academic Information</h3>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="class10school">Class 10 School Name:</label><br>
+                    <input type="text" id="class10school" name="class10school"
+                    placeholder="Enter Class 10 School Name" size="40">
+                </td>
+          
+                <td>
+                    <label for="class12school">Class 12 School Name:</label><br>
+                    <input type="text" id="class12school" name="class12school"
+                    placeholder="Enter Class 12 School Name" size="40">
+                </td>
+
+            </tr>
+
+            <tr>
+                
+                <td>
+                    <label for="class10percentage">Class 10 Percentage:</label><br>
+                    <input type="number" id="class10percentage" name="class10percentage"
+                    min="0" max="100" step="0.01"
+                    placeholder="Enter Class 10 Percentage">
+                </td>
+
+                <td>
+                    <label for="class12percentage">Class 12 Percentage:</label><br>
+                    <input type="number" id="class12percentage" name="class12percentage"
+                    min="0" max="100" step="0.01"
+                    placeholder="Enter Class 12 Percentage">
+                </td>
+            </tr>
+
+
+            
+
+            <tr>
+                <td>
+                    <h4>Gender</h4>
+                    <input type="radio" id="male" name="gender" value="Male">
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female">Female</label>
+                </td>
+
+                <td>
+                    <label for="city">City:</label><br>
+                    <select name="city" id="city">
+                        <option value="Delhi">Delhi</option>
+                        <option value="Mumbai">Mumbai</option>
+                        <option value="Bangalore">Bangalore</option>
+                        <option value="Chandigarh">Chandigarh</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <h4>Hobbies</h4>
+
+                    <input type="checkbox" id="reading" name="hobbies" value="Reading">
+                    <label for="reading">Reading</label>
+
+                    <input type="checkbox" id="music" name="hobbies" value="Music">
+                    <label for="music">Music</label>
+
+                    <input type="checkbox" id="coding" name="hobbies" value="Coding">
+                    <label for="coding">Coding</label>
+
+                    <input type="checkbox" id="dance" name="hobbies" value="Dancing">
+                    <label for="dance">Dancing</label>
+
+                    <input type="checkbox" id="sports" name="hobbies" value="Sports">
+                    <label for="sports">Sports</label>
+
+                    <input type="checkbox" id="chess" name="hobbies" value="Chess">
+                    <label for="chess">Chess</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <label for="address">Address:</label><br>
+                    <textarea id="address" name="address" rows="3" cols="100"
+                    placeholder="Enter full address"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+
+</body>
+</html>

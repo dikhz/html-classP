@@ -1,0 +1,44 @@
+# STUDENT HUB – STUDENT DASHBOARD WEBPAGE
+
+## 1. Project Overview
+The Student Hub webpage is a student dashboard designed to display important academic information in one place. It provides an overview of courses, assignments, attendance, achievements, recent activities, and announcements.
+
+The webpage is created using HTML, CSS, and Bootstrap 5. It uses a blue-themed design with cards, progress bars, badges, and responsive layouts.
+
+## 2. What the Webpage Shows
+
+### A. Navigation Bar
+- Displays the website name **STUDENT HUB**.
+- Contains four navigation links:
+  - Home
+  - Courses
+  - Activities
+  - Contact
+- Uses Bootstrap classes to create a dark-colored navigation bar.
+- Each link navigates to its corresponding section on the same webpage.
+
+### B. Welcome Section
+- Displays the heading **Welcome, Student!**
+- Includes the message "Learn, explore and achieve your academic goals."
+- Contains an Explore Courses button that takes users to the Courses section.
+- Displays a graduation cap emoji.
+- Uses a blue gradient background with rounded corners.
+
+### C. Dashboard Overview
+Displays four cards containing sample academic information:
+
+1. **Total Courses:** 06 courses enrolled.
+2. **Assignments:** 12 assignments completed.
+3. **Attendance:** 85% overall attendance.
+4. **Achievements:** 08 badges earned.
+
+Each card contains an emoji, heading, numerical value, and short description.
+
+### D. My Courses Section
+Displays three course cards:
+
+1. **C Programming:** Shows information about programming logic and problem-solving, with an 80% progress bar.
+2. **Web Technology:** Describes HTML, CSS, and website development, with a 65% progress bar.
+3. **Mathematics:** Describes analytical and mathematical skills, with a 55% progress bar.
+
+Each course card includes a View Course button and

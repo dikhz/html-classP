@@ -1,0 +1,523 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodieHub - Restaurant</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #fffaf3;
+            color: #333;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #252525;
+            color: white;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav h1 {
+            color: #ff9f43;
+            font-size: 28px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav ul li a:hover {
+            color: #ff9f43;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 400px;
+            background-color: #ffe2c2;
+            padding: 65px 7%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .hero-content {
+            flex: 1;
+            min-width: 260px;
+        }
+
+        .hero-content h2 {
+            font-size: 43px;
+            color: #8e3b16;
+            margin-bottom: 18px;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            line-height: 1.7;
+            color: #65432d;
+            margin-bottom: 25px;
+        }
+
+        .hero-content button {
+            background-color: #e85d04;
+            color: white;
+            padding: 13px 25px;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .hero-content button:hover {
+            background-color: #b83e00;
+        }
+
+        .hero-image {
+            flex: 1;
+            min-width: 260px;
+            min-height: 240px;
+            background-color: #f9b77b;
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 110px;
+        }
+
+        /* Categories */
+        .categories {
+            padding: 45px 7%;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 32px;
+            color: #8e3b16;
+            margin-bottom: 12px;
+        }
+
+        .section-description {
+            color: #777;
+            margin-bottom: 30px;
+        }
+
+        .category-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .category {
+            width: 150px;
+            padding: 20px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #00000012;
+            transition: 0.3s;
+        }
+
+        .category:hover {
+            transform: translateY(-6px);
+            background-color: #fff0df;
+        }
+
+        .category span {
+            font-size: 42px;
+        }
+
+        .category h3 {
+            margin-top: 12px;
+            color: #65432d;
+        }
+
+        /* Food Menu */
+        .menu {
+            padding: 50px 7%;
+            background-color: #fff0df;
+            text-align: center;
+        }
+
+        .food-container {
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .food-card {
+            width: 260px;
+            background-color: white;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px #00000015;
+            transition: 0.3s;
+            text-align: left;
+        }
+
+        .food-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px #00000025;
+        }
+
+        .food-image {
+            height: 160px;
+            background-color: #ffd6ad;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 75px;
+        }
+
+        .food-info {
+            padding: 18px;
+        }
+
+        .food-info h3 {
+            color: #8e3b16;
+            margin-bottom: 10px;
+            font-size: 21px;
+        }
+
+        .food-info p {
+            color: #777;
+            line-height: 1.5;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        .price {
+            color: #e85d04;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .food-info button {
+            width: 100%;
+            padding: 11px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 6px;
+            background-color: #e85d04;
+            color: white;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        .food-info button:hover {
+            background-color: #b83e00;
+        }
+
+        /* Special Offer */
+        .offer {
+            margin: 50px 7%;
+            padding: 35px;
+            background-color: #8e3b16;
+            color: white;
+            border-radius: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .offer h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .offer p {
+            color: #ffe0c2;
+            line-height: 1.6;
+        }
+
+        .offer button {
+            padding: 13px 25px;
+            background-color: #ffb703;
+            border: none;
+            border-radius: 6px;
+            color: #333;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        /* Why Choose Us */
+        .features {
+            padding: 40px 7%;
+            text-align: center;
+        }
+
+        .feature-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .feature {
+            flex: 1;
+            min-width: 220px;
+            padding: 25px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #00000012;
+        }
+
+        .feature span {
+            font-size: 40px;
+        }
+
+        .feature h3 {
+            color: #8e3b16;
+            margin: 12px 0;
+        }
+
+        .feature p {
+            color: #777;
+            line-height: 1.5;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #252525;
+            color: white;
+            padding: 35px 7%;
+            text-align: center;
+        }
+
+        footer h2 {
+            color: #ff9f43;
+            margin-bottom: 12px;
+        }
+
+        footer p {
+            color: #cccccc;
+            margin: 8px 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav ul {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-content h2 {
+                font-size: 32px;
+            }
+
+            .hero-image {
+                width: 100%;
+            }
+
+            .offer {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .food-card {
+                width: 100%;
+                max-width: 350px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h1>🍴 FoodieHub</h1>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#about">About Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <h2>Good Food, Good Mood!</h2>
+
+            <p>
+                Discover delicious food made with fresh ingredients.
+                From cheesy pizzas to tasty burgers, enjoy your
+                favourite meals with FoodieHub.
+            </p>
+
+            <button onclick="document.getElementById('menu').scrollIntoView()">
+                Explore Menu
+            </button>
+        </div>
+
+        <div class="hero-image">
+            🍕
+        </div>
+
+    </section>
+
+    <!-- Categories -->
+    <section class="categories" id="categories">
+
+        <h2 class="section-title">Explore Categories</h2>
+
+        <p class="section-description">
+            Find something delicious for every craving.
+        </p>
+
+        <div class="category-container">
+
+            <div class="category">
+                <span>🍕</span>
+                <h3>Pizza</h3>
+            </div>
+
+            <div class="category">
+                <span>🍔</span>
+                <h3>Burgers</h3>
+            </div>
+
+            <div class="category">
+                <span>🍝</span>
+                <h3>Pasta</h3>
+            </div>
+
+            <div class="category">
+                <span>🍰</span>
+                <h3>Desserts</h3>
+            </div>
+
+            <div class="category">
+                <span>🥤</span>
+                <h3>Drinks</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Food Menu -->
+    <section class="menu" id="menu">
+
+        <h2 class="section-title">Our Popular Menu</h2>
+
+        <p class="section-description">
+            Some of our most loved dishes, prepared just for you.
+        </p>
+
+        <div class="food-container">
+
+            <div class="food-card">
+                <div class="food-image">🍕</div>
+
+                <div class="food-info">
+                    <h3>Margherita Pizza</h3>
+                    <p>
+                        Fresh mozzarella, tomato sauce and delicious herbs.
+                    </p>
+                    <div class="price">₹249</div>
+                    <button>Order Now</button>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image">🍔</div>
+
+                <div class="food-info">
+                    <h3>Classic Burger</h3>
+                    <p>
+                        A crispy patty with fresh vegetables and special sauce.
+                    </p>
+                    <div class="price">₹179</div>
+                    <button>Order Now</button>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image">🍝</div>
+
+                <div class="food-info">
+                    <h3>White Sauce Pasta</h3>
+                    <p>
+                        Creamy pasta with vegetables and Italian seasoning.
+                    </p>
+                    <div class="price">₹199</div>
+                    <button>Order Now</button>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image">🥪</div>
+
+                <div class="food-info">
+                    <h3>Cheese Sandwich</h3>
+                    <p>
+                        Grilled bread filled with cheese and fresh vegetables.
+                    </p>
+                    <div class="price">₹129</div>
+                    <button>Order Now</button>
+                </div>
+            </div>
+
+           
+        
+    </section>
+
+    
+    
+    <!-- Footer -->
+    <footer>
+
+        <h2>🍴 FoodieHub</h2>
+
+        <p>Delicious food, unforgettable moments.</p>
+
+        <p>Contact: foodiehub@example.com</p>
+
+        <p>© 2026 FoodieHub. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>

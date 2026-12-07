@@ -1,0 +1,793 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotionX - Creative Animation Studio</title>
+
+    <style>
+        /* Universal Selector */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #10101c;
+            color: white;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #191929;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        nav h1 {
+            color: #a78bfa;
+            font-size: 29px;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 28px;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #eeeeff;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #a78bfa;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 470px;
+            padding: 70px 8%;
+            background: linear-gradient(120deg, #252044, #17172b);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 35px;
+            flex-wrap: wrap;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            flex: 1;
+            min-width: 270px;
+        }
+
+        .hero-content h3 {
+            color: #a78bfa;
+            font-size: 17px;
+            letter-spacing: 3px;
+            margin-bottom: 18px;
+        }
+
+        .hero-content h2 {
+            font-size: 52px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero-content h2 span {
+            color: #a78bfa;
+        }
+
+        .hero-content p {
+            color: #c5c4d8;
+            font-size: 17px;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            max-width: 550px;
+        }
+
+        /* Button Transition */
+        .main-button {
+            padding: 14px 28px;
+            background-color: #8b5cf6;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.4s ease;
+        }
+
+        .main-button:hover {
+            background-color: #6d28d9;
+            transform: scale(1.08);
+            box-shadow: 0 5px 25px #8b5cf680;
+        }
+
+        /* Animated Hero Image */
+        .hero-image {
+            flex: 1;
+            min-width: 250px;
+            min-height: 280px;
+            background-color: #352b60;
+            border-radius: 25px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 120px;
+            animation: floatImage 3s ease-in-out infinite;
+        }
+
+        /* Keyframe Animation */
+        @keyframes floatImage {
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-20px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
+
+        /* Common Section */
+        .section {
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 35px;
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .section-title span {
+            color: #a78bfa;
+        }
+
+        .section-description {
+            color: #aaa9c0;
+            line-height: 1.7;
+            margin-bottom: 35px;
+        }
+
+        /* Animation Demonstration */
+        .demo {
+            background-color: #191929;
+        }
+
+        .demo-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .demo-box {
+            width: 170px;
+            height: 150px;
+            background-color: #33275c;
+            border: 2px solid #a78bfa;
+            border-radius: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 15px;
+            transition: all 0.5s ease;
+        }
+
+        .demo-box span {
+            font-size: 38px;
+        }
+
+        .demo-box h3 {
+            font-size: 16px;
+            color: #d8c9ff;
+        }
+
+        /* Transform: Scale */
+        .scale-box:hover {
+            transform: scale(1.2);
+        }
+
+        /* Transform: Rotate */
+        .rotate-box:hover {
+            transform: rotate(12deg);
+        }
+
+        /* Transform: Translate */
+        .translate-box:hover {
+            transform: translateY(-18px);
+        }
+
+        /* Transform: Skew */
+        .skew-box:hover {
+            transform: skew(-8deg);
+        }
+
+        /* Services */
+        .services {
+            background-color: #10101c;
+        }
+
+        .service-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .service-card {
+            flex: 1;
+            min-width: 220px;
+            max-width: 300px;
+            background-color: #1d1d31;
+            padding: 30px 22px;
+            border-radius: 15px;
+            border: 1px solid #393354;
+            transition: all 0.4s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-12px) scale(1.03);
+            border-color: #a78bfa;
+            box-shadow: 0 10px 25px #8b5cf630;
+        }
+
+        .service-card span {
+            font-size: 45px;
+        }
+
+        .service-card h3 {
+            color: #a78bfa;
+            margin: 18px 0 12px;
+        }
+
+        .service-card p {
+            color: #b9b8ca;
+            line-height: 1.7;
+        }
+
+        /* Projects */
+        .projects {
+            background-color: #191929;
+        }
+
+        .project-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .project-card {
+            flex: 1;
+            min-width: 220px;
+            max-width: 300px;
+            background-color: #24243b;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.4s ease;
+        }
+
+        .project-card:hover {
+            transform: scale(1.06);
+            box-shadow: 0 10px 30px #8b5cf650;
+        }
+
+        .project-image {
+            height: 180px;
+            background-color: #40316f;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 75px;
+            transition: transform 0.5s ease;
+        }
+
+        .project-card:hover .project-image {
+            transform: rotate(-5deg) scale(1.1);
+        }
+
+        .project-info {
+            padding: 22px;
+            text-align: left;
+        }
+
+        .project-info h3 {
+            color: #c4b5fd;
+            margin-bottom: 12px;
+        }
+
+        .project-info p {
+            color: #c1bfd1;
+            line-height: 1.7;
+        }
+
+        /* Animated Banner */
+        .banner {
+            margin: 55px 8%;
+            padding: 45px 25px;
+            background: linear-gradient(110deg, #6d28d9, #a78bfa);
+            border-radius: 18px;
+            text-align: center;
+            animation: bannerGlow 3s ease-in-out infinite alternate;
+        }
+
+        .banner h2 {
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        .banner p {
+            line-height: 1.7;
+            color: #f0eaff;
+        }
+
+        @keyframes bannerGlow {
+            from {
+                box-shadow: 0 0 10px #8b5cf630;
+            }
+
+            to {
+                box-shadow: 0 0 35px #a78bfa90;
+            }
+        }
+
+        /* Team */
+        .team-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .team-card {
+            width: 220px;
+            padding: 25px;
+            background-color: #1d1d31;
+            border-radius: 14px;
+            transition: 0.4s;
+        }
+
+        .team-card:hover {
+            transform: rotate(2deg) translateY(-8px);
+            background-color: #302650;
+        }
+
+        .team-card span {
+            font-size: 55px;
+        }
+
+        .team-card h3 {
+            color: #a78bfa;
+            margin: 15px 0 8px;
+        }
+
+        .team-card p {
+            color: #c1bfd1;
+        }
+
+        /* Contact */
+        .contact {
+            background-color: #191929;
+        }
+
+        .contact-container {
+            max-width: 600px;
+            margin: auto;
+            background-color: #24243b;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: left;
+        }
+
+        .contact-container label {
+            display: block;
+            color: #c4b5fd;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        .contact-container input,
+        .contact-container textarea {
+            width: 100%;
+            padding: 13px;
+            margin-bottom: 20px;
+            background-color: #17172b;
+            color: white;
+            border: 1px solid #494363;
+            border-radius: 6px;
+            font-size: 15px;
+            transition: border 0.3s;
+        }
+
+        .contact-container input:focus,
+        .contact-container textarea:focus {
+            outline: none;
+            border-color: #a78bfa;
+        }
+
+        .contact-container textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        .contact-container button {
+            padding: 13px 25px;
+            background-color: #8b5cf6;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .contact-container button:hover {
+            transform: translateX(8px);
+            background-color: #6d28d9;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0a0a14;
+            padding: 35px 8%;
+            text-align: center;
+        }
+
+        footer h2 {
+            color: #a78bfa;
+            margin-bottom: 12px;
+        }
+
+        footer p {
+            color: #aaa9c0;
+            margin: 8px 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+            }
+
+            nav ul {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-content h2 {
+                font-size: 36px;
+            }
+
+            .hero-image {
+                width: 100%;
+            }
+
+            .demo-box {
+                width: 140px;
+            }
+
+            .service-card,
+            .project-card {
+                max-width: 100%;
+            }
+
+            .banner {
+                margin: 35px 5%;
+            }
+
+            .contact-container {
+                padding: 20px;
+            }
+        }
+
+        /* Respect reduced-motion preference */
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h1>MotionX.</h1>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#demo">Transforms</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h3>WELCOME TO MOTIONX</h3>
+
+            <h2>Bring Your Ideas <span>To Life.</span></h2>
+
+            <p>
+                Explore the world of creative animations and interactive
+                designs. We use modern visual effects to make digital
+                experiences more attractive and engaging.
+            </p>
+
+            <button class="main-button"
+                onclick="document.getElementById('demo').scrollIntoView()">
+                Explore Animations
+            </button>
+
+        </div>
+
+        <div class="hero-image">
+            🚀
+        </div>
+
+    </section>
+
+    <!-- Transform Demonstration -->
+    <section class="section demo" id="demo">
+
+        <h2 class="section-title">CSS <span>Transforms</span></h2>
+
+        <p class="section-description">
+            Move your mouse over each box to see different CSS transforms.
+        </p>
+
+        <div class="demo-container">
+
+            <div class="demo-box scale-box">
+                <span>🔍</span>
+                <h3>Scale</h3>
+            </div>
+
+            <div class="demo-box rotate-box">
+                <span>🔄</span>
+                <h3>Rotate</h3>
+            </div>
+
+            <div class="demo-box translate-box">
+                <span>⬆️</span>
+                <h3>Translate</h3>
+            </div>
+
+            <div class="demo-box skew-box">
+                <span>📐</span>
+                <h3>Skew</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Services -->
+    <section class="section services" id="services">
+
+        <h2 class="section-title">Our <span>Services</span></h2>
+
+        <p class="section-description">
+            Creative solutions for modern digital experiences.
+        </p>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <span>🎨</span>
+                <h3>Graphic Design</h3>
+                <p>
+                    Designing attractive graphics, logos,
+                    posters and creative brand identities.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <span>💻</span>
+                <h3>Web Development</h3>
+                <p>
+                    Building responsive and interactive
+                    websites using modern web technologies.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <span>✨</span>
+                <h3>Motion Graphics</h3>
+                <p>
+                    Adding animations, transitions and
+                    visual effects to digital interfaces.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+    <section class="section projects" id="projects">
+
+        <h2 class="section-title">Creative <span>Projects</span></h2>
+
+        <p class="section-description">
+            Some examples of creative digital work.
+        </p>
+
+        <div class="project-container">
+
+            <div class="project-card">
+
+                <div class="project-image">🌐</div>
+
+                <div class="project-info">
+                    <h3>Website Design</h3>
+                    <p>
+                        A modern website design with interactive
+                        cards and smooth transitions.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <div class="project-image">📱</div>
+
+                <div class="project-info">
+                    <h3>Mobile Interface</h3>
+                    <p>
+                        A clean interface concept with
+                        animated buttons and visual elements.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <div class="project-image">🎬</div>
+
+                <div class="project-info">
+                    <h3>Motion Design</h3>
+                    <p>
+                        Creative visual elements using
+                        CSS animations and keyframes.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Animated Banner -->
+    <section class="banner">
+
+        <h2>Creativity Has No Limits!</h2>
+
+        <p>
+            Design. Animate. Innovate.
+            Turn simple ideas into extraordinary experiences.
+        </p>
+
+    </section>
+
+    <!-- Team -->
+    <section class="section">
+
+        <h2 class="section-title">Meet Our <span>Team</span></h2>
+
+        <p class="section-description">
+            Creative minds working together.
+        </p>
+
+        <div class="team-container">
+
+            <div class="team-card">
+                <span>👩‍💻</span>
+                <h3>Sarah</h3>
+                <p>Web Developer</p>
+            </div>
+
+            <div class="team-card">
+                <span>👨‍🎨</span>
+                <h3>David</h3>
+                <p>UI Designer</p>
+            </div>
+
+            <div class="team-card">
+                <span>👩‍🚀</span>
+                <h3>Emma</h3>
+                <p>Animation Designer</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+
+        <h2 class="section-title">Get In <span>Touch</span></h2>
+
+        <p class="section-description">
+            Have a creative idea? Let's work together.
+        </p>
+
+        <div class="contact-container">
+
+            <form onsubmit="event.preventDefault(); alert('Thank you for contacting MotionX!');">
+
+                <label for="name">Your Name</label>
+                <input type="text" id="name"
+                       placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                       placeholder="Enter your email" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message"
+                          placeholder="Write your message..."
+                          required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <h2>MotionX.</h2>
+
+        <p>Making Digital Experiences Move.</p>
+
+        <p>Contact: hello@motionx.example</p>
+
+        <p>© 2026 MotionX. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>

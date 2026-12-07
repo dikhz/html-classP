@@ -1,0 +1,643 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="CampusFest 2026 - Annual college cultural and technical festival.">
+    <title>CampusFest 2026 | College Events</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f6fc;
+            color: #252542;
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        header {
+            background: #171735;
+            color: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            color: #ffbd59;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #ffbd59;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 450px;
+            background:
+                linear-gradient(rgba(20,20,50,0.75), rgba(20,20,50,0.75)),
+                url("https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1400")
+                center/cover no-repeat;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 50px 8%;
+        }
+
+        .hero-content {
+            max-width: 750px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #ffbd59;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ffbd59;
+            color: #171735;
+            padding: 12px 28px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #ff9f1c;
+            transform: translateY(-3px);
+        }
+
+        /* Common Sections */
+        section {
+            padding: 65px 8%;
+        }
+
+        .heading {
+            text-align: center;
+            font-size: 32px;
+            color: #171735;
+            margin-bottom: 10px;
+        }
+
+        .subheading {
+            text-align: center;
+            color: #77778e;
+            margin-bottom: 35px;
+        }
+
+        /* About Event */
+        .about {
+            display: flex;
+            align-items: center;
+            gap: 35px;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .about-text h2 {
+            font-size: 29px;
+            color: #171735;
+            margin-bottom: 15px;
+        }
+
+        .about-image {
+            flex: 1;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        /* Event Cards */
+        .events {
+            background: #eceefa;
+        }
+
+        .event-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .event-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .event-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .event-card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+        }
+
+        .event-info {
+            padding: 22px;
+        }
+
+        .event-info h3 {
+            color: #171735;
+            margin-bottom: 10px;
+        }
+
+        .event-info p {
+            color: #666;
+        }
+
+        .event-date {
+            color: #e58b15;
+            font-weight: bold;
+            margin-top: 12px;
+        }
+
+        /* Gallery */
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .gallery-container img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .gallery-container img:hover {
+            transform: scale(1.04);
+        }
+
+        /* Schedule */
+        .schedule {
+            background: #171735;
+            color: white;
+        }
+
+        .schedule .heading {
+            color: white;
+        }
+
+        .schedule-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            color: #252542;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .schedule-table th,
+        .schedule-table td {
+            padding: 16px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .schedule-table th {
+            background: #ffbd59;
+            color: #171735;
+        }
+
+        /* Registration */
+        .register {
+            text-align: center;
+            background: #ffbd59;
+        }
+
+        .register h2 {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .register .btn {
+            background: #171735;
+            color: white;
+            margin-top: 18px;
+        }
+
+        /* Footer */
+        footer {
+            background: #101024;
+            color: white;
+            text-align: center;
+            padding: 30px 8%;
+        }
+
+        footer p {
+            color: #c4c4d5;
+            margin: 6px;
+        }
+
+        /* Tablet Responsive */
+        @media (max-width: 900px) {
+            .event-container,
+            .gallery-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .about {
+                flex-direction: column;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+
+            .hero {
+                min-height: 380px;
+            }
+
+            .hero h1 {
+                font-size: 33px;
+            }
+
+            .hero p {
+                font-size: 15px;
+            }
+
+            .event-container,
+            .gallery-container {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 45px 6%;
+            }
+
+            .schedule-table th,
+            .schedule-table td {
+                padding: 10px 6px;
+                font-size: 13px;
+            }
+        }
+
+        /* Accessibility: respect reduced-motion preference */
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                transition-duration: 0.01ms !important;
+                animation-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="logo">CampusFest.</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#events">Events</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#schedule">Schedule</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>Welcome to <span>CampusFest 2026</span></h1>
+
+                <p>
+                    Experience music, technology, creativity and
+                    unforgettable memories at our annual college festival.
+                </p>
+
+                <a href="#events" class="btn">Explore Events</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <div class="about">
+
+                <div class="about-text">
+                    <h2>More Than Just A Festival!</h2>
+
+                    <p>
+                        CampusFest is the annual celebration of talent,
+                        innovation and student creativity. It brings
+                        together students from different colleges to
+                        participate in exciting competitions.
+                    </p>
+
+                    <br>
+
+                    <p>
+                        From musical performances to technical challenges,
+                        the festival provides opportunities to learn,
+                        collaborate and showcase your skills.
+                    </p>
+
+                    <br>
+
+                    <p><strong>Date:</strong> 15–17 December 2026</p>
+                    <p><strong>Venue:</strong> ABC College Campus</p>
+                </div>
+
+                <div class="about-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=900"
+                        alt="Students participating in a college event"
+                        loading="lazy"
+                        width="900"
+                        height="600">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Events Section -->
+        <section class="events" id="events">
+            <h2 class="heading">Our Exciting Events</h2>
+
+            <p class="subheading">
+                Discover something interesting for everyone.
+            </p>
+
+            <div class="event-container">
+
+                <article class="event-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=800"
+                        alt="Live music concert"
+                        loading="lazy"
+                        width="800"
+                        height="500">
+
+                    <div class="event-info">
+                        <h3>Music Night</h3>
+                        <p>Enjoy live performances, singing and amazing music.</p>
+                        <p class="event-date">15 December | 6 PM</p>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800"
+                        alt="Students working on technology"
+                        loading="lazy"
+                        width="800"
+                        height="500">
+
+                    <div class="event-info">
+                        <h3>Tech Hackathon</h3>
+                        <p>Build innovative solutions and showcase your coding skills.</p>
+                        <p class="event-date">16 December | 10 AM</p>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=800"
+                        alt="Stage dance performance"
+                        loading="lazy"
+                        width="800"
+                        height="500">
+
+                    <div class="event-info">
+                        <h3>Dance Competition</h3>
+                        <p>Show your talent through energetic dance performances.</p>
+                        <p class="event-date">16 December | 4 PM</p>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=800"
+                        alt="Food festival"
+                        loading="lazy"
+                        width="800"
+                        height="500">
+
+                    <div class="event-info">
+                        <h3>Food Carnival</h3>
+                        <p>Explore delicious food and different cuisines.</p>
+                        <p class="event-date">17 December | 12 PM</p>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?w=800"
+                        alt="College celebration"
+                        loading="lazy"
+                        width="800"
+                        height="500">
+
+                    <div class="event-info">
+                        <h3>Photography</h3>
+                        <p>Capture creative moments and participate in photo challenges.</p>
+                        <p class="event-date">17 December | 2 PM</p>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=800"
+                        alt="Speaker addressing an audience"
+                        loading="lazy"
+                        width="800"
+                        height="500">
+
+                    <div class="event-info">
+                        <h3>Guest Sessions</h3>
+                        <p>Learn from inspiring speakers and industry experts.</p>
+                        <p class="event-date">17 December | 5 PM</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery">
+            <h2 class="heading">Festival Gallery</h2>
+
+            <p class="subheading">
+                A glimpse of the celebrations and campus life.
+            </p>
+
+            <div class="gallery-container">
+                <img
+                    src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800"
+                    alt="Music festival lights"
+                    loading="lazy"
+                    width="800"
+                    height="500">
+
+                <img
+                    src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800"
+                    alt="Friends enjoying together"
+                    loading="lazy"
+                    width="800"
+                    height="500">
+
+                <img
+                    src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800"
+                    alt="Conference event"
+                    loading="lazy"
+                    width="800"
+                    height="500">
+            </div>
+        </section>
+
+        <!-- Event Schedule -->
+        <section class="schedule" id="schedule">
+            <h2 class="heading">Event Schedule</h2>
+
+            <p class="subheading">
+                Plan your three days at CampusFest.
+            </p>
+
+            <table class="schedule-table">
+                <tr>
+                    <th>Date</th>
+                    <th>Event</th>
+                    <th>Time</th>
+                </tr>
+
+                <tr>
+                    <td>15 Dec</td>
+                    <td>Opening Ceremony</td>
+                    <td>10:00 AM</td>
+                </tr>
+
+                <tr>
+                    <td>15 Dec</td>
+                    <td>Music Night</td>
+                    <td>6:00 PM</td>
+                </tr>
+
+                <tr>
+                    <td>16 Dec</td>
+                    <td>Tech Hackathon</td>
+                    <td>10:00 AM</td>
+                </tr>
+
+                <tr>
+                    <td>16 Dec</td>
+                    <td>Dance Competition</td>
+                    <td>4:00 PM</td>
+                </tr>
+
+                <tr>
+                    <td>17 Dec</td>
+                    <td>Closing Ceremony</td>
+                    <td>6:00 PM</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Registration -->
+        <section class="register">
+            <h2>Be A Part of CampusFest!</h2>
+
+            <p>
+                Don't miss the opportunity to experience three
+                amazing days of learning and entertainment.
+            </p>
+
+            <a href="mailto:events@abccollege.edu?subject=CampusFest%20Registration"
+               class="btn">
+                Register Now
+            </a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <h2>CampusFest 2026</h2>
+
+        <p>ABC College, Chandigarh, India</p>
+        <p>Email: events@abccollege.edu</p>
+        <p>Follow us on Instagram | Facebook | LinkedIn</p>
+
+        <p>© 2026 CampusFest. All Rights Reserved.</p>
+
+        <a href="#home" style="color:#ffbd59;">
+            Back to Top ↑
+        </a>
+    </footer>
+
+</body>
+</html>
